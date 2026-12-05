@@ -1,0 +1,2921 @@
+date,topic,interest,source
+2025-01-01,Academic pressure,25.29,simulated
+2025-01-02,Academic pressure,25.08,simulated
+2025-01-03,Academic pressure,29.46,simulated
+2025-01-04,Academic pressure,33.56,simulated
+2025-01-05,Academic pressure,28.02,simulated
+2025-01-06,Academic pressure,28.07,simulated
+2025-01-07,Academic pressure,29.44,simulated
+2025-01-08,Academic pressure,27.27,simulated
+2025-01-09,Academic pressure,32.09,simulated
+2025-01-10,Academic pressure,31.66,simulated
+2025-01-11,Academic pressure,29.58,simulated
+2025-01-12,Academic pressure,34.03,simulated
+2025-01-13,Academic pressure,31.84,simulated
+2025-01-14,Academic pressure,29.3,simulated
+2025-01-15,Academic pressure,33.67,simulated
+2025-01-16,Academic pressure,33.69,simulated
+2025-01-17,Academic pressure,36.19,simulated
+2025-01-18,Academic pressure,36.1,simulated
+2025-01-19,Academic pressure,33.54,simulated
+2025-01-20,Academic pressure,32.68,simulated
+2025-01-21,Academic pressure,34.28,simulated
+2025-01-22,Academic pressure,35.52,simulated
+2025-01-23,Academic pressure,35.99,simulated
+2025-01-24,Academic pressure,35.51,simulated
+2025-01-25,Academic pressure,34.36,simulated
+2025-01-26,Academic pressure,37.62,simulated
+2025-01-27,Academic pressure,32.56,simulated
+2025-01-28,Academic pressure,41.94,simulated
+2025-01-29,Academic pressure,36.67,simulated
+2025-01-30,Academic pressure,30.84,simulated
+2025-01-31,Academic pressure,34.58,simulated
+2025-02-01,Academic pressure,36.12,simulated
+2025-02-02,Academic pressure,32.5,simulated
+2025-02-03,Academic pressure,28.77,simulated
+2025-02-04,Academic pressure,29.82,simulated
+2025-02-05,Academic pressure,34.22,simulated
+2025-02-06,Academic pressure,26.96,simulated
+2025-02-07,Academic pressure,27.48,simulated
+2025-02-08,Academic pressure,33.03,simulated
+2025-02-09,Academic pressure,30.32,simulated
+2025-02-10,Academic pressure,28.45,simulated
+2025-02-11,Academic pressure,28.59,simulated
+2025-02-12,Academic pressure,25.19,simulated
+2025-02-13,Academic pressure,30.58,simulated
+2025-02-14,Academic pressure,26.22,simulated
+2025-02-15,Academic pressure,26.54,simulated
+2025-02-16,Academic pressure,28.7,simulated
+2025-02-17,Academic pressure,26.41,simulated
+2025-02-18,Academic pressure,24.58,simulated
+2025-02-19,Academic pressure,20.26,simulated
+2025-02-20,Academic pressure,26.87,simulated
+2025-02-21,Academic pressure,25.55,simulated
+2025-02-22,Academic pressure,23.33,simulated
+2025-02-23,Academic pressure,21.36,simulated
+2025-02-24,Academic pressure,24.12,simulated
+2025-02-25,Academic pressure,25.15,simulated
+2025-02-26,Academic pressure,23.66,simulated
+2025-02-27,Academic pressure,27.96,simulated
+2025-02-28,Academic pressure,24.87,simulated
+2025-03-01,Academic pressure,22.18,simulated
+2025-03-02,Academic pressure,24.49,simulated
+2025-03-03,Academic pressure,22.23,simulated
+2025-03-04,Academic pressure,22.06,simulated
+2025-03-05,Academic pressure,25.69,simulated
+2025-03-06,Academic pressure,19.02,simulated
+2025-03-07,Academic pressure,21.74,simulated
+2025-03-08,Academic pressure,25.23,simulated
+2025-03-09,Academic pressure,22.62,simulated
+2025-03-10,Academic pressure,20.66,simulated
+2025-03-11,Academic pressure,16.76,simulated
+2025-03-12,Academic pressure,15.21,simulated
+2025-03-13,Academic pressure,28.44,simulated
+2025-03-14,Academic pressure,23.36,simulated
+2025-03-15,Academic pressure,20.94,simulated
+2025-03-16,Academic pressure,24.04,simulated
+2025-03-17,Academic pressure,20.48,simulated
+2025-03-18,Academic pressure,22.69,simulated
+2025-03-19,Academic pressure,21.26,simulated
+2025-03-20,Academic pressure,20.28,simulated
+2025-03-21,Academic pressure,18.66,simulated
+2025-03-22,Academic pressure,20.66,simulated
+2025-03-23,Academic pressure,29.03,simulated
+2025-03-24,Academic pressure,23.54,simulated
+2025-03-25,Academic pressure,28.66,simulated
+2025-03-26,Academic pressure,30.5,simulated
+2025-03-27,Academic pressure,28.26,simulated
+2025-03-28,Academic pressure,27.92,simulated
+2025-03-29,Academic pressure,29.83,simulated
+2025-03-30,Academic pressure,28.8,simulated
+2025-03-31,Academic pressure,34.28,simulated
+2025-04-01,Academic pressure,36.93,simulated
+2025-04-02,Academic pressure,36.28,simulated
+2025-04-03,Academic pressure,26.1,simulated
+2025-04-04,Academic pressure,31.86,simulated
+2025-04-05,Academic pressure,33.8,simulated
+2025-04-06,Academic pressure,35.78,simulated
+2025-04-07,Academic pressure,29.79,simulated
+2025-04-08,Academic pressure,30.32,simulated
+2025-04-09,Academic pressure,40.02,simulated
+2025-04-10,Academic pressure,34.95,simulated
+2025-04-11,Academic pressure,32.68,simulated
+2025-04-12,Academic pressure,34.32,simulated
+2025-04-13,Academic pressure,39.26,simulated
+2025-04-14,Academic pressure,36.05,simulated
+2025-04-15,Academic pressure,39.64,simulated
+2025-04-16,Academic pressure,36.34,simulated
+2025-04-17,Academic pressure,34.38,simulated
+2025-04-18,Academic pressure,44.18,simulated
+2025-04-19,Academic pressure,41.36,simulated
+2025-04-20,Academic pressure,39.39,simulated
+2025-04-21,Academic pressure,39.01,simulated
+2025-04-22,Academic pressure,45.12,simulated
+2025-04-23,Academic pressure,42.61,simulated
+2025-04-24,Academic pressure,44.35,simulated
+2025-04-25,Academic pressure,39.19,simulated
+2025-04-26,Academic pressure,41.08,simulated
+2025-04-27,Academic pressure,42.09,simulated
+2025-04-28,Academic pressure,39.15,simulated
+2025-04-29,Academic pressure,40.39,simulated
+2025-04-30,Academic pressure,38.77,simulated
+2025-05-01,Academic pressure,41.53,simulated
+2025-05-02,Academic pressure,36.14,simulated
+2025-05-03,Academic pressure,41.56,simulated
+2025-05-04,Academic pressure,40.49,simulated
+2025-05-05,Academic pressure,38.63,simulated
+2025-05-06,Academic pressure,40.24,simulated
+2025-05-07,Academic pressure,37.43,simulated
+2025-05-08,Academic pressure,36.12,simulated
+2025-05-09,Academic pressure,39.35,simulated
+2025-05-10,Academic pressure,39.04,simulated
+2025-05-11,Academic pressure,35.31,simulated
+2025-05-12,Academic pressure,34.6,simulated
+2025-05-13,Academic pressure,35.35,simulated
+2025-05-14,Academic pressure,33.77,simulated
+2025-05-15,Academic pressure,39.51,simulated
+2025-05-16,Academic pressure,35.4,simulated
+2025-05-17,Academic pressure,34.01,simulated
+2025-05-18,Academic pressure,30.68,simulated
+2025-05-19,Academic pressure,35.21,simulated
+2025-05-20,Academic pressure,30.69,simulated
+2025-05-21,Academic pressure,30.11,simulated
+2025-05-22,Academic pressure,33.93,simulated
+2025-05-23,Academic pressure,32.35,simulated
+2025-05-24,Academic pressure,23.26,simulated
+2025-05-25,Academic pressure,29.9,simulated
+2025-05-26,Academic pressure,30.38,simulated
+2025-05-27,Academic pressure,28.64,simulated
+2025-05-28,Academic pressure,29.83,simulated
+2025-05-29,Academic pressure,23.63,simulated
+2025-05-30,Academic pressure,20.3,simulated
+2025-05-31,Academic pressure,25.65,simulated
+2025-06-01,Academic pressure,29.23,simulated
+2025-06-02,Academic pressure,18.55,simulated
+2025-06-03,Academic pressure,25.57,simulated
+2025-06-04,Academic pressure,22.25,simulated
+2025-06-05,Academic pressure,27.24,simulated
+2025-06-06,Academic pressure,33.84,simulated
+2025-06-07,Academic pressure,27.34,simulated
+2025-06-08,Academic pressure,27.74,simulated
+2025-06-09,Academic pressure,30.69,simulated
+2025-06-10,Academic pressure,28.39,simulated
+2025-06-11,Academic pressure,27.86,simulated
+2025-06-12,Academic pressure,31.51,simulated
+2025-06-13,Academic pressure,30.41,simulated
+2025-06-14,Academic pressure,30.16,simulated
+2025-06-15,Academic pressure,29.21,simulated
+2025-06-16,Academic pressure,28.95,simulated
+2025-06-17,Academic pressure,33.14,simulated
+2025-06-18,Academic pressure,29.81,simulated
+2025-06-19,Academic pressure,34.97,simulated
+2025-06-20,Academic pressure,28.62,simulated
+2025-06-21,Academic pressure,36.57,simulated
+2025-06-22,Academic pressure,34.22,simulated
+2025-06-23,Academic pressure,30.45,simulated
+2025-06-24,Academic pressure,35.45,simulated
+2025-06-25,Academic pressure,32.56,simulated
+2025-06-26,Academic pressure,35.22,simulated
+2025-06-27,Academic pressure,34.27,simulated
+2025-06-28,Academic pressure,35.95,simulated
+2025-06-29,Academic pressure,39.8,simulated
+2025-06-30,Academic pressure,39.16,simulated
+2025-07-01,Academic pressure,34.85,simulated
+2025-07-02,Academic pressure,35.65,simulated
+2025-07-03,Academic pressure,40.29,simulated
+2025-07-04,Academic pressure,41.11,simulated
+2025-07-05,Academic pressure,38.66,simulated
+2025-07-06,Academic pressure,46.05,simulated
+2025-07-07,Academic pressure,44.29,simulated
+2025-07-08,Academic pressure,40.52,simulated
+2025-07-09,Academic pressure,40.77,simulated
+2025-07-10,Academic pressure,42.76,simulated
+2025-07-11,Academic pressure,42.93,simulated
+2025-07-12,Academic pressure,48.15,simulated
+2025-07-13,Academic pressure,47.77,simulated
+2025-07-14,Academic pressure,45.32,simulated
+2025-07-15,Academic pressure,47.61,simulated
+2025-07-16,Academic pressure,48.38,simulated
+2025-07-17,Academic pressure,46.38,simulated
+2025-07-18,Academic pressure,47.68,simulated
+2025-07-19,Academic pressure,48.47,simulated
+2025-07-20,Academic pressure,48.34,simulated
+2025-07-21,Academic pressure,44.69,simulated
+2025-07-22,Academic pressure,45.1,simulated
+2025-07-23,Academic pressure,46.34,simulated
+2025-07-24,Academic pressure,45.12,simulated
+2025-07-25,Academic pressure,42.81,simulated
+2025-07-26,Academic pressure,49.21,simulated
+2025-07-27,Academic pressure,48.14,simulated
+2025-07-28,Academic pressure,42.96,simulated
+2025-07-29,Academic pressure,46.1,simulated
+2025-07-30,Academic pressure,46.08,simulated
+2025-07-31,Academic pressure,46.95,simulated
+2025-08-01,Academic pressure,42.9,simulated
+2025-08-02,Academic pressure,41.79,simulated
+2025-08-03,Academic pressure,47.1,simulated
+2025-08-04,Academic pressure,40.59,simulated
+2025-08-05,Academic pressure,44.12,simulated
+2025-08-06,Academic pressure,43.45,simulated
+2025-08-07,Academic pressure,43.65,simulated
+2025-08-08,Academic pressure,44.34,simulated
+2025-08-09,Academic pressure,47.93,simulated
+2025-08-10,Academic pressure,37.88,simulated
+2025-08-11,Academic pressure,44.83,simulated
+2025-08-12,Academic pressure,34.19,simulated
+2025-08-13,Academic pressure,45.42,simulated
+2025-08-14,Academic pressure,34.62,simulated
+2025-08-15,Academic pressure,47.57,simulated
+2025-08-16,Academic pressure,38.61,simulated
+2025-08-17,Academic pressure,43.17,simulated
+2025-08-18,Academic pressure,42.08,simulated
+2025-08-19,Academic pressure,37.05,simulated
+2025-08-20,Academic pressure,36.84,simulated
+2025-08-21,Academic pressure,34.97,simulated
+2025-08-22,Academic pressure,39.43,simulated
+2025-08-23,Academic pressure,35.41,simulated
+2025-08-24,Academic pressure,33.85,simulated
+2025-08-25,Academic pressure,37.57,simulated
+2025-08-26,Academic pressure,32.95,simulated
+2025-08-27,Academic pressure,34.37,simulated
+2025-08-28,Academic pressure,35.42,simulated
+2025-08-29,Academic pressure,32.94,simulated
+2025-08-30,Academic pressure,33.21,simulated
+2025-08-31,Academic pressure,39.13,simulated
+2025-09-01,Academic pressure,33.79,simulated
+2025-09-02,Academic pressure,33.24,simulated
+2025-09-03,Academic pressure,33.75,simulated
+2025-09-04,Academic pressure,35.63,simulated
+2025-09-05,Academic pressure,31.19,simulated
+2025-09-06,Academic pressure,35.65,simulated
+2025-09-07,Academic pressure,35.24,simulated
+2025-09-08,Academic pressure,29.26,simulated
+2025-09-09,Academic pressure,40.19,simulated
+2025-09-10,Academic pressure,39.41,simulated
+2025-09-11,Academic pressure,32.89,simulated
+2025-09-12,Academic pressure,32.22,simulated
+2025-09-13,Academic pressure,36.61,simulated
+2025-09-14,Academic pressure,32.01,simulated
+2025-09-15,Academic pressure,40.78,simulated
+2025-09-16,Academic pressure,35.71,simulated
+2025-09-17,Academic pressure,42.44,simulated
+2025-09-18,Academic pressure,35.58,simulated
+2025-09-19,Academic pressure,38.23,simulated
+2025-09-20,Academic pressure,42.9,simulated
+2025-09-21,Academic pressure,38.68,simulated
+2025-09-22,Academic pressure,41.04,simulated
+2025-09-23,Academic pressure,44.09,simulated
+2025-09-24,Academic pressure,39.75,simulated
+2025-09-25,Academic pressure,38.24,simulated
+2025-09-26,Academic pressure,38.27,simulated
+2025-09-27,Academic pressure,45.02,simulated
+2025-09-28,Academic pressure,45.07,simulated
+2025-09-29,Academic pressure,47.71,simulated
+2025-09-30,Academic pressure,44.33,simulated
+2025-10-01,Academic pressure,41.48,simulated
+2025-10-02,Academic pressure,39.33,simulated
+2025-10-03,Academic pressure,55.59,simulated
+2025-10-04,Academic pressure,49.15,simulated
+2025-10-05,Academic pressure,48.56,simulated
+2025-10-06,Academic pressure,49.54,simulated
+2025-10-07,Academic pressure,44.94,simulated
+2025-10-08,Academic pressure,47.36,simulated
+2025-10-09,Academic pressure,55.46,simulated
+2025-10-10,Academic pressure,52.66,simulated
+2025-10-11,Academic pressure,48.82,simulated
+2025-10-12,Academic pressure,47.83,simulated
+2025-10-13,Academic pressure,50.33,simulated
+2025-10-14,Academic pressure,51.26,simulated
+2025-10-15,Academic pressure,58.65,simulated
+2025-10-16,Academic pressure,52.2,simulated
+2025-10-17,Academic pressure,49.42,simulated
+2025-10-18,Academic pressure,53.0,simulated
+2025-10-19,Academic pressure,54.12,simulated
+2025-10-20,Academic pressure,49.59,simulated
+2025-10-21,Academic pressure,54.71,simulated
+2025-10-22,Academic pressure,57.16,simulated
+2025-10-23,Academic pressure,53.94,simulated
+2025-10-24,Academic pressure,51.09,simulated
+2025-10-25,Academic pressure,51.81,simulated
+2025-10-26,Academic pressure,48.3,simulated
+2025-10-27,Academic pressure,52.72,simulated
+2025-10-28,Academic pressure,53.86,simulated
+2025-10-29,Academic pressure,50.01,simulated
+2025-10-30,Academic pressure,58.26,simulated
+2025-10-31,Academic pressure,54.53,simulated
+2025-11-01,Academic pressure,46.46,simulated
+2025-11-02,Academic pressure,46.18,simulated
+2025-11-03,Academic pressure,48.17,simulated
+2025-11-04,Academic pressure,55.45,simulated
+2025-11-05,Academic pressure,52.99,simulated
+2025-11-06,Academic pressure,54.76,simulated
+2025-11-07,Academic pressure,49.47,simulated
+2025-11-08,Academic pressure,48.35,simulated
+2025-11-09,Academic pressure,44.76,simulated
+2025-11-10,Academic pressure,49.07,simulated
+2025-11-11,Academic pressure,46.95,simulated
+2025-11-12,Academic pressure,46.35,simulated
+2025-11-13,Academic pressure,51.42,simulated
+2025-11-14,Academic pressure,45.7,simulated
+2025-11-15,Academic pressure,49.59,simulated
+2025-11-16,Academic pressure,40.36,simulated
+2025-11-17,Academic pressure,52.73,simulated
+2025-11-18,Academic pressure,43.1,simulated
+2025-11-19,Academic pressure,45.91,simulated
+2025-11-20,Academic pressure,45.97,simulated
+2025-11-21,Academic pressure,41.49,simulated
+2025-11-22,Academic pressure,45.06,simulated
+2025-11-23,Academic pressure,44.88,simulated
+2025-11-24,Academic pressure,39.81,simulated
+2025-11-25,Academic pressure,39.55,simulated
+2025-11-26,Academic pressure,41.53,simulated
+2025-11-27,Academic pressure,40.83,simulated
+2025-11-28,Academic pressure,45.16,simulated
+2025-11-29,Academic pressure,42.93,simulated
+2025-11-30,Academic pressure,40.49,simulated
+2025-12-01,Academic pressure,42.44,simulated
+2025-12-02,Academic pressure,34.43,simulated
+2025-12-03,Academic pressure,38.72,simulated
+2025-12-04,Academic pressure,41.46,simulated
+2025-12-05,Academic pressure,44.01,simulated
+2025-12-06,Academic pressure,41.37,simulated
+2025-12-07,Academic pressure,45.3,simulated
+2025-12-08,Academic pressure,43.71,simulated
+2025-12-09,Academic pressure,39.87,simulated
+2025-12-10,Academic pressure,41.17,simulated
+2025-12-11,Academic pressure,43.11,simulated
+2025-12-12,Academic pressure,40.88,simulated
+2025-12-13,Academic pressure,47.18,simulated
+2025-12-14,Academic pressure,39.66,simulated
+2025-12-15,Academic pressure,44.36,simulated
+2025-12-16,Academic pressure,46.08,simulated
+2025-12-17,Academic pressure,43.42,simulated
+2025-12-18,Academic pressure,43.25,simulated
+2025-12-19,Academic pressure,45.17,simulated
+2025-12-20,Academic pressure,48.39,simulated
+2025-12-21,Academic pressure,45.03,simulated
+2025-12-22,Academic pressure,43.91,simulated
+2025-12-23,Academic pressure,51.17,simulated
+2025-12-24,Academic pressure,49.52,simulated
+2025-12-25,Academic pressure,51.97,simulated
+2025-12-26,Academic pressure,51.85,simulated
+2025-12-27,Academic pressure,56.74,simulated
+2025-12-28,Academic pressure,54.17,simulated
+2025-12-29,Academic pressure,49.28,simulated
+2025-12-30,Academic pressure,53.48,simulated
+2025-12-31,Academic pressure,51.01,simulated
+2025-01-01,Social anxiety,32.37,simulated
+2025-01-02,Social anxiety,29.86,simulated
+2025-01-03,Social anxiety,33.57,simulated
+2025-01-04,Social anxiety,36.35,simulated
+2025-01-05,Social anxiety,34.78,simulated
+2025-01-06,Social anxiety,31.9,simulated
+2025-01-07,Social anxiety,30.81,simulated
+2025-01-08,Social anxiety,41.85,simulated
+2025-01-09,Social anxiety,36.6,simulated
+2025-01-10,Social anxiety,33.22,simulated
+2025-01-11,Social anxiety,37.1,simulated
+2025-01-12,Social anxiety,42.27,simulated
+2025-01-13,Social anxiety,37.51,simulated
+2025-01-14,Social anxiety,27.2,simulated
+2025-01-15,Social anxiety,43.4,simulated
+2025-01-16,Social anxiety,29.73,simulated
+2025-01-17,Social anxiety,34.47,simulated
+2025-01-18,Social anxiety,31.46,simulated
+2025-01-19,Social anxiety,32.38,simulated
+2025-01-20,Social anxiety,35.16,simulated
+2025-01-21,Social anxiety,27.77,simulated
+2025-01-22,Social anxiety,33.37,simulated
+2025-01-23,Social anxiety,36.71,simulated
+2025-01-24,Social anxiety,30.35,simulated
+2025-01-25,Social anxiety,28.3,simulated
+2025-01-26,Social anxiety,31.62,simulated
+2025-01-27,Social anxiety,30.58,simulated
+2025-01-28,Social anxiety,29.35,simulated
+2025-01-29,Social anxiety,27.1,simulated
+2025-01-30,Social anxiety,31.75,simulated
+2025-01-31,Social anxiety,31.5,simulated
+2025-02-01,Social anxiety,26.04,simulated
+2025-02-02,Social anxiety,25.98,simulated
+2025-02-03,Social anxiety,28.69,simulated
+2025-02-04,Social anxiety,24.92,simulated
+2025-02-05,Social anxiety,27.89,simulated
+2025-02-06,Social anxiety,31.31,simulated
+2025-02-07,Social anxiety,26.29,simulated
+2025-02-08,Social anxiety,22.41,simulated
+2025-02-09,Social anxiety,26.83,simulated
+2025-02-10,Social anxiety,24.74,simulated
+2025-02-11,Social anxiety,24.47,simulated
+2025-02-12,Social anxiety,26.02,simulated
+2025-02-13,Social anxiety,26.36,simulated
+2025-02-14,Social anxiety,24.12,simulated
+2025-02-15,Social anxiety,23.6,simulated
+2025-02-16,Social anxiety,29.76,simulated
+2025-02-17,Social anxiety,27.0,simulated
+2025-02-18,Social anxiety,25.76,simulated
+2025-02-19,Social anxiety,23.55,simulated
+2025-02-20,Social anxiety,20.08,simulated
+2025-02-21,Social anxiety,26.45,simulated
+2025-02-22,Social anxiety,23.52,simulated
+2025-02-23,Social anxiety,21.4,simulated
+2025-02-24,Social anxiety,22.5,simulated
+2025-02-25,Social anxiety,20.46,simulated
+2025-02-26,Social anxiety,26.69,simulated
+2025-02-27,Social anxiety,25.78,simulated
+2025-02-28,Social anxiety,24.52,simulated
+2025-03-01,Social anxiety,24.13,simulated
+2025-03-02,Social anxiety,22.53,simulated
+2025-03-03,Social anxiety,18.53,simulated
+2025-03-04,Social anxiety,21.07,simulated
+2025-03-05,Social anxiety,23.49,simulated
+2025-03-06,Social anxiety,23.49,simulated
+2025-03-07,Social anxiety,27.51,simulated
+2025-03-08,Social anxiety,29.58,simulated
+2025-03-09,Social anxiety,27.29,simulated
+2025-03-10,Social anxiety,32.45,simulated
+2025-03-11,Social anxiety,26.44,simulated
+2025-03-12,Social anxiety,28.97,simulated
+2025-03-13,Social anxiety,29.82,simulated
+2025-03-14,Social anxiety,33.86,simulated
+2025-03-15,Social anxiety,31.53,simulated
+2025-03-16,Social anxiety,32.24,simulated
+2025-03-17,Social anxiety,27.51,simulated
+2025-03-18,Social anxiety,30.41,simulated
+2025-03-19,Social anxiety,37.03,simulated
+2025-03-20,Social anxiety,28.15,simulated
+2025-03-21,Social anxiety,39.03,simulated
+2025-03-22,Social anxiety,37.12,simulated
+2025-03-23,Social anxiety,33.98,simulated
+2025-03-24,Social anxiety,34.32,simulated
+2025-03-25,Social anxiety,43.08,simulated
+2025-03-26,Social anxiety,42.18,simulated
+2025-03-27,Social anxiety,38.12,simulated
+2025-03-28,Social anxiety,39.39,simulated
+2025-03-29,Social anxiety,37.53,simulated
+2025-03-30,Social anxiety,40.33,simulated
+2025-03-31,Social anxiety,38.33,simulated
+2025-04-01,Social anxiety,40.52,simulated
+2025-04-02,Social anxiety,46.55,simulated
+2025-04-03,Social anxiety,41.16,simulated
+2025-04-04,Social anxiety,38.59,simulated
+2025-04-05,Social anxiety,37.9,simulated
+2025-04-06,Social anxiety,42.6,simulated
+2025-04-07,Social anxiety,40.11,simulated
+2025-04-08,Social anxiety,43.28,simulated
+2025-04-09,Social anxiety,37.78,simulated
+2025-04-10,Social anxiety,44.78,simulated
+2025-04-11,Social anxiety,39.55,simulated
+2025-04-12,Social anxiety,42.86,simulated
+2025-04-13,Social anxiety,41.66,simulated
+2025-04-14,Social anxiety,47.74,simulated
+2025-04-15,Social anxiety,42.97,simulated
+2025-04-16,Social anxiety,48.14,simulated
+2025-04-17,Social anxiety,43.79,simulated
+2025-04-18,Social anxiety,46.15,simulated
+2025-04-19,Social anxiety,40.99,simulated
+2025-04-20,Social anxiety,42.36,simulated
+2025-04-21,Social anxiety,44.66,simulated
+2025-04-22,Social anxiety,43.38,simulated
+2025-04-23,Social anxiety,41.88,simulated
+2025-04-24,Social anxiety,38.92,simulated
+2025-04-25,Social anxiety,39.01,simulated
+2025-04-26,Social anxiety,42.47,simulated
+2025-04-27,Social anxiety,42.65,simulated
+2025-04-28,Social anxiety,36.38,simulated
+2025-04-29,Social anxiety,35.46,simulated
+2025-04-30,Social anxiety,34.5,simulated
+2025-05-01,Social anxiety,39.23,simulated
+2025-05-02,Social anxiety,33.47,simulated
+2025-05-03,Social anxiety,38.23,simulated
+2025-05-04,Social anxiety,36.94,simulated
+2025-05-05,Social anxiety,33.2,simulated
+2025-05-06,Social anxiety,39.06,simulated
+2025-05-07,Social anxiety,29.54,simulated
+2025-05-08,Social anxiety,38.47,simulated
+2025-05-09,Social anxiety,34.03,simulated
+2025-05-10,Social anxiety,26.45,simulated
+2025-05-11,Social anxiety,37.07,simulated
+2025-05-12,Social anxiety,34.86,simulated
+2025-05-13,Social anxiety,30.33,simulated
+2025-05-14,Social anxiety,28.42,simulated
+2025-05-15,Social anxiety,26.33,simulated
+2025-05-16,Social anxiety,38.04,simulated
+2025-05-17,Social anxiety,27.82,simulated
+2025-05-18,Social anxiety,26.63,simulated
+2025-05-19,Social anxiety,31.08,simulated
+2025-05-20,Social anxiety,25.27,simulated
+2025-05-21,Social anxiety,27.17,simulated
+2025-05-22,Social anxiety,33.08,simulated
+2025-05-23,Social anxiety,31.5,simulated
+2025-05-24,Social anxiety,29.0,simulated
+2025-05-25,Social anxiety,30.3,simulated
+2025-05-26,Social anxiety,29.05,simulated
+2025-05-27,Social anxiety,30.36,simulated
+2025-05-28,Social anxiety,28.46,simulated
+2025-05-29,Social anxiety,29.25,simulated
+2025-05-30,Social anxiety,29.44,simulated
+2025-05-31,Social anxiety,29.41,simulated
+2025-06-01,Social anxiety,35.07,simulated
+2025-06-02,Social anxiety,34.64,simulated
+2025-06-03,Social anxiety,29.95,simulated
+2025-06-04,Social anxiety,29.61,simulated
+2025-06-05,Social anxiety,33.19,simulated
+2025-06-06,Social anxiety,40.63,simulated
+2025-06-07,Social anxiety,31.61,simulated
+2025-06-08,Social anxiety,34.76,simulated
+2025-06-09,Social anxiety,36.07,simulated
+2025-06-10,Social anxiety,36.07,simulated
+2025-06-11,Social anxiety,35.62,simulated
+2025-06-12,Social anxiety,41.07,simulated
+2025-06-13,Social anxiety,39.59,simulated
+2025-06-14,Social anxiety,41.4,simulated
+2025-06-15,Social anxiety,41.26,simulated
+2025-06-16,Social anxiety,42.81,simulated
+2025-06-17,Social anxiety,45.52,simulated
+2025-06-18,Social anxiety,45.39,simulated
+2025-06-19,Social anxiety,49.0,simulated
+2025-06-20,Social anxiety,46.29,simulated
+2025-06-21,Social anxiety,41.24,simulated
+2025-06-22,Social anxiety,46.38,simulated
+2025-06-23,Social anxiety,46.54,simulated
+2025-06-24,Social anxiety,50.72,simulated
+2025-06-25,Social anxiety,42.6,simulated
+2025-06-26,Social anxiety,47.68,simulated
+2025-06-27,Social anxiety,44.45,simulated
+2025-06-28,Social anxiety,48.49,simulated
+2025-06-29,Social anxiety,46.73,simulated
+2025-06-30,Social anxiety,49.21,simulated
+2025-07-01,Social anxiety,43.9,simulated
+2025-07-02,Social anxiety,50.84,simulated
+2025-07-03,Social anxiety,49.38,simulated
+2025-07-04,Social anxiety,49.47,simulated
+2025-07-05,Social anxiety,55.08,simulated
+2025-07-06,Social anxiety,48.27,simulated
+2025-07-07,Social anxiety,50.59,simulated
+2025-07-08,Social anxiety,49.96,simulated
+2025-07-09,Social anxiety,50.32,simulated
+2025-07-10,Social anxiety,56.42,simulated
+2025-07-11,Social anxiety,49.93,simulated
+2025-07-12,Social anxiety,47.99,simulated
+2025-07-13,Social anxiety,55.22,simulated
+2025-07-14,Social anxiety,48.56,simulated
+2025-07-15,Social anxiety,44.5,simulated
+2025-07-16,Social anxiety,46.9,simulated
+2025-07-17,Social anxiety,45.16,simulated
+2025-07-18,Social anxiety,43.24,simulated
+2025-07-19,Social anxiety,47.26,simulated
+2025-07-20,Social anxiety,47.82,simulated
+2025-07-21,Social anxiety,51.22,simulated
+2025-07-22,Social anxiety,49.2,simulated
+2025-07-23,Social anxiety,48.67,simulated
+2025-07-24,Social anxiety,43.83,simulated
+2025-07-25,Social anxiety,48.73,simulated
+2025-07-26,Social anxiety,49.81,simulated
+2025-07-27,Social anxiety,46.36,simulated
+2025-07-28,Social anxiety,45.98,simulated
+2025-07-29,Social anxiety,40.44,simulated
+2025-07-30,Social anxiety,46.92,simulated
+2025-07-31,Social anxiety,48.62,simulated
+2025-08-01,Social anxiety,43.77,simulated
+2025-08-02,Social anxiety,40.54,simulated
+2025-08-03,Social anxiety,41.37,simulated
+2025-08-04,Social anxiety,40.13,simulated
+2025-08-05,Social anxiety,39.86,simulated
+2025-08-06,Social anxiety,42.45,simulated
+2025-08-07,Social anxiety,40.93,simulated
+2025-08-08,Social anxiety,42.7,simulated
+2025-08-09,Social anxiety,40.43,simulated
+2025-08-10,Social anxiety,36.37,simulated
+2025-08-11,Social anxiety,37.13,simulated
+2025-08-12,Social anxiety,36.64,simulated
+2025-08-13,Social anxiety,37.5,simulated
+2025-08-14,Social anxiety,43.2,simulated
+2025-08-15,Social anxiety,43.48,simulated
+2025-08-16,Social anxiety,39.95,simulated
+2025-08-17,Social anxiety,37.66,simulated
+2025-08-18,Social anxiety,33.11,simulated
+2025-08-19,Social anxiety,37.8,simulated
+2025-08-20,Social anxiety,34.74,simulated
+2025-08-21,Social anxiety,42.01,simulated
+2025-08-22,Social anxiety,32.36,simulated
+2025-08-23,Social anxiety,38.42,simulated
+2025-08-24,Social anxiety,34.77,simulated
+2025-08-25,Social anxiety,37.53,simulated
+2025-08-26,Social anxiety,39.77,simulated
+2025-08-27,Social anxiety,41.08,simulated
+2025-08-28,Social anxiety,38.11,simulated
+2025-08-29,Social anxiety,40.89,simulated
+2025-08-30,Social anxiety,36.97,simulated
+2025-08-31,Social anxiety,40.08,simulated
+2025-09-01,Social anxiety,42.77,simulated
+2025-09-02,Social anxiety,41.21,simulated
+2025-09-03,Social anxiety,39.1,simulated
+2025-09-04,Social anxiety,40.35,simulated
+2025-09-05,Social anxiety,44.76,simulated
+2025-09-06,Social anxiety,38.98,simulated
+2025-09-07,Social anxiety,39.99,simulated
+2025-09-08,Social anxiety,45.22,simulated
+2025-09-09,Social anxiety,42.7,simulated
+2025-09-10,Social anxiety,40.27,simulated
+2025-09-11,Social anxiety,49.3,simulated
+2025-09-12,Social anxiety,42.58,simulated
+2025-09-13,Social anxiety,45.91,simulated
+2025-09-14,Social anxiety,45.29,simulated
+2025-09-15,Social anxiety,46.89,simulated
+2025-09-16,Social anxiety,45.76,simulated
+2025-09-17,Social anxiety,51.18,simulated
+2025-09-18,Social anxiety,49.99,simulated
+2025-09-19,Social anxiety,53.21,simulated
+2025-09-20,Social anxiety,49.03,simulated
+2025-09-21,Social anxiety,57.83,simulated
+2025-09-22,Social anxiety,46.27,simulated
+2025-09-23,Social anxiety,47.76,simulated
+2025-09-24,Social anxiety,58.29,simulated
+2025-09-25,Social anxiety,54.93,simulated
+2025-09-26,Social anxiety,54.99,simulated
+2025-09-27,Social anxiety,55.69,simulated
+2025-09-28,Social anxiety,56.51,simulated
+2025-09-29,Social anxiety,56.05,simulated
+2025-09-30,Social anxiety,52.59,simulated
+2025-10-01,Social anxiety,58.23,simulated
+2025-10-02,Social anxiety,58.02,simulated
+2025-10-03,Social anxiety,60.54,simulated
+2025-10-04,Social anxiety,61.73,simulated
+2025-10-05,Social anxiety,57.57,simulated
+2025-10-06,Social anxiety,53.0,simulated
+2025-10-07,Social anxiety,62.07,simulated
+2025-10-08,Social anxiety,53.72,simulated
+2025-10-09,Social anxiety,57.78,simulated
+2025-10-10,Social anxiety,55.94,simulated
+2025-10-11,Social anxiety,55.33,simulated
+2025-10-12,Social anxiety,58.79,simulated
+2025-10-13,Social anxiety,57.07,simulated
+2025-10-14,Social anxiety,57.68,simulated
+2025-10-15,Social anxiety,53.47,simulated
+2025-10-16,Social anxiety,55.13,simulated
+2025-10-17,Social anxiety,53.06,simulated
+2025-10-18,Social anxiety,54.45,simulated
+2025-10-19,Social anxiety,54.34,simulated
+2025-10-20,Social anxiety,59.86,simulated
+2025-10-21,Social anxiety,53.16,simulated
+2025-10-22,Social anxiety,47.15,simulated
+2025-10-23,Social anxiety,57.28,simulated
+2025-10-24,Social anxiety,54.0,simulated
+2025-10-25,Social anxiety,51.8,simulated
+2025-10-26,Social anxiety,50.42,simulated
+2025-10-27,Social anxiety,48.42,simulated
+2025-10-28,Social anxiety,56.59,simulated
+2025-10-29,Social anxiety,50.45,simulated
+2025-10-30,Social anxiety,44.6,simulated
+2025-10-31,Social anxiety,50.32,simulated
+2025-11-01,Social anxiety,52.49,simulated
+2025-11-02,Social anxiety,48.88,simulated
+2025-11-03,Social anxiety,45.26,simulated
+2025-11-04,Social anxiety,44.55,simulated
+2025-11-05,Social anxiety,44.36,simulated
+2025-11-06,Social anxiety,51.28,simulated
+2025-11-07,Social anxiety,46.12,simulated
+2025-11-08,Social anxiety,40.94,simulated
+2025-11-09,Social anxiety,46.8,simulated
+2025-11-10,Social anxiety,45.77,simulated
+2025-11-11,Social anxiety,43.73,simulated
+2025-11-12,Social anxiety,41.78,simulated
+2025-11-13,Social anxiety,41.44,simulated
+2025-11-14,Social anxiety,47.72,simulated
+2025-11-15,Social anxiety,45.06,simulated
+2025-11-16,Social anxiety,45.66,simulated
+2025-11-17,Social anxiety,44.89,simulated
+2025-11-18,Social anxiety,45.11,simulated
+2025-11-19,Social anxiety,42.74,simulated
+2025-11-20,Social anxiety,43.58,simulated
+2025-11-21,Social anxiety,47.78,simulated
+2025-11-22,Social anxiety,48.66,simulated
+2025-11-23,Social anxiety,40.92,simulated
+2025-11-24,Social anxiety,44.16,simulated
+2025-11-25,Social anxiety,47.55,simulated
+2025-11-26,Social anxiety,50.96,simulated
+2025-11-27,Social anxiety,50.98,simulated
+2025-11-28,Social anxiety,43.59,simulated
+2025-11-29,Social anxiety,50.19,simulated
+2025-11-30,Social anxiety,46.96,simulated
+2025-12-01,Social anxiety,50.36,simulated
+2025-12-02,Social anxiety,50.07,simulated
+2025-12-03,Social anxiety,44.41,simulated
+2025-12-04,Social anxiety,50.38,simulated
+2025-12-05,Social anxiety,52.3,simulated
+2025-12-06,Social anxiety,49.79,simulated
+2025-12-07,Social anxiety,49.69,simulated
+2025-12-08,Social anxiety,46.32,simulated
+2025-12-09,Social anxiety,53.7,simulated
+2025-12-10,Social anxiety,52.89,simulated
+2025-12-11,Social anxiety,50.13,simulated
+2025-12-12,Social anxiety,52.56,simulated
+2025-12-13,Social anxiety,54.63,simulated
+2025-12-14,Social anxiety,53.13,simulated
+2025-12-15,Social anxiety,55.44,simulated
+2025-12-16,Social anxiety,50.81,simulated
+2025-12-17,Social anxiety,60.73,simulated
+2025-12-18,Social anxiety,57.33,simulated
+2025-12-19,Social anxiety,54.58,simulated
+2025-12-20,Social anxiety,51.07,simulated
+2025-12-21,Social anxiety,62.09,simulated
+2025-12-22,Social anxiety,61.21,simulated
+2025-12-23,Social anxiety,60.68,simulated
+2025-12-24,Social anxiety,63.12,simulated
+2025-12-25,Social anxiety,63.57,simulated
+2025-12-26,Social anxiety,62.0,simulated
+2025-12-27,Social anxiety,61.05,simulated
+2025-12-28,Social anxiety,60.92,simulated
+2025-12-29,Social anxiety,63.77,simulated
+2025-12-30,Social anxiety,66.99,simulated
+2025-12-31,Social anxiety,62.75,simulated
+2025-01-01,Loneliness,40.7,simulated
+2025-01-02,Loneliness,37.23,simulated
+2025-01-03,Loneliness,37.05,simulated
+2025-01-04,Loneliness,42.9,simulated
+2025-01-05,Loneliness,40.38,simulated
+2025-01-06,Loneliness,40.16,simulated
+2025-01-07,Loneliness,32.41,simulated
+2025-01-08,Loneliness,41.04,simulated
+2025-01-09,Loneliness,33.85,simulated
+2025-01-10,Loneliness,33.02,simulated
+2025-01-11,Loneliness,26.81,simulated
+2025-01-12,Loneliness,33.84,simulated
+2025-01-13,Loneliness,29.18,simulated
+2025-01-14,Loneliness,33.2,simulated
+2025-01-15,Loneliness,28.03,simulated
+2025-01-16,Loneliness,36.44,simulated
+2025-01-17,Loneliness,32.23,simulated
+2025-01-18,Loneliness,36.94,simulated
+2025-01-19,Loneliness,26.56,simulated
+2025-01-20,Loneliness,33.81,simulated
+2025-01-21,Loneliness,23.3,simulated
+2025-01-22,Loneliness,28.88,simulated
+2025-01-23,Loneliness,25.92,simulated
+2025-01-24,Loneliness,26.05,simulated
+2025-01-25,Loneliness,25.44,simulated
+2025-01-26,Loneliness,23.86,simulated
+2025-01-27,Loneliness,22.47,simulated
+2025-01-28,Loneliness,24.58,simulated
+2025-01-29,Loneliness,25.94,simulated
+2025-01-30,Loneliness,28.8,simulated
+2025-01-31,Loneliness,25.95,simulated
+2025-02-01,Loneliness,28.34,simulated
+2025-02-02,Loneliness,20.22,simulated
+2025-02-03,Loneliness,23.2,simulated
+2025-02-04,Loneliness,26.51,simulated
+2025-02-05,Loneliness,25.33,simulated
+2025-02-06,Loneliness,21.67,simulated
+2025-02-07,Loneliness,27.05,simulated
+2025-02-08,Loneliness,22.69,simulated
+2025-02-09,Loneliness,22.02,simulated
+2025-02-10,Loneliness,25.93,simulated
+2025-02-11,Loneliness,24.63,simulated
+2025-02-12,Loneliness,23.24,simulated
+2025-02-13,Loneliness,23.36,simulated
+2025-02-14,Loneliness,22.09,simulated
+2025-02-15,Loneliness,24.41,simulated
+2025-02-16,Loneliness,29.23,simulated
+2025-02-17,Loneliness,27.04,simulated
+2025-02-18,Loneliness,29.58,simulated
+2025-02-19,Loneliness,28.69,simulated
+2025-02-20,Loneliness,25.77,simulated
+2025-02-21,Loneliness,23.15,simulated
+2025-02-22,Loneliness,25.83,simulated
+2025-02-23,Loneliness,27.14,simulated
+2025-02-24,Loneliness,27.47,simulated
+2025-02-25,Loneliness,33.24,simulated
+2025-02-26,Loneliness,33.81,simulated
+2025-02-27,Loneliness,38.14,simulated
+2025-02-28,Loneliness,29.84,simulated
+2025-03-01,Loneliness,37.56,simulated
+2025-03-02,Loneliness,38.18,simulated
+2025-03-03,Loneliness,33.35,simulated
+2025-03-04,Loneliness,36.11,simulated
+2025-03-05,Loneliness,39.06,simulated
+2025-03-06,Loneliness,35.8,simulated
+2025-03-07,Loneliness,36.2,simulated
+2025-03-08,Loneliness,35.34,simulated
+2025-03-09,Loneliness,30.76,simulated
+2025-03-10,Loneliness,38.64,simulated
+2025-03-11,Loneliness,36.88,simulated
+2025-03-12,Loneliness,36.34,simulated
+2025-03-13,Loneliness,41.36,simulated
+2025-03-14,Loneliness,36.25,simulated
+2025-03-15,Loneliness,43.51,simulated
+2025-03-16,Loneliness,43.0,simulated
+2025-03-17,Loneliness,40.77,simulated
+2025-03-18,Loneliness,42.17,simulated
+2025-03-19,Loneliness,39.15,simulated
+2025-03-20,Loneliness,45.3,simulated
+2025-03-21,Loneliness,43.9,simulated
+2025-03-22,Loneliness,44.38,simulated
+2025-03-23,Loneliness,45.31,simulated
+2025-03-24,Loneliness,42.06,simulated
+2025-03-25,Loneliness,39.57,simulated
+2025-03-26,Loneliness,47.1,simulated
+2025-03-27,Loneliness,46.35,simulated
+2025-03-28,Loneliness,42.7,simulated
+2025-03-29,Loneliness,45.52,simulated
+2025-03-30,Loneliness,48.01,simulated
+2025-03-31,Loneliness,47.56,simulated
+2025-04-01,Loneliness,42.32,simulated
+2025-04-02,Loneliness,39.38,simulated
+2025-04-03,Loneliness,39.7,simulated
+2025-04-04,Loneliness,42.49,simulated
+2025-04-05,Loneliness,47.55,simulated
+2025-04-06,Loneliness,40.68,simulated
+2025-04-07,Loneliness,40.76,simulated
+2025-04-08,Loneliness,40.35,simulated
+2025-04-09,Loneliness,40.24,simulated
+2025-04-10,Loneliness,41.41,simulated
+2025-04-11,Loneliness,37.19,simulated
+2025-04-12,Loneliness,43.86,simulated
+2025-04-13,Loneliness,39.73,simulated
+2025-04-14,Loneliness,47.15,simulated
+2025-04-15,Loneliness,35.73,simulated
+2025-04-16,Loneliness,43.55,simulated
+2025-04-17,Loneliness,42.49,simulated
+2025-04-18,Loneliness,36.61,simulated
+2025-04-19,Loneliness,36.18,simulated
+2025-04-20,Loneliness,34.14,simulated
+2025-04-21,Loneliness,33.72,simulated
+2025-04-22,Loneliness,35.99,simulated
+2025-04-23,Loneliness,35.62,simulated
+2025-04-24,Loneliness,30.33,simulated
+2025-04-25,Loneliness,41.61,simulated
+2025-04-26,Loneliness,33.57,simulated
+2025-04-27,Loneliness,34.18,simulated
+2025-04-28,Loneliness,31.77,simulated
+2025-04-29,Loneliness,32.54,simulated
+2025-04-30,Loneliness,31.98,simulated
+2025-05-01,Loneliness,32.79,simulated
+2025-05-02,Loneliness,32.53,simulated
+2025-05-03,Loneliness,34.8,simulated
+2025-05-04,Loneliness,32.92,simulated
+2025-05-05,Loneliness,34.23,simulated
+2025-05-06,Loneliness,32.01,simulated
+2025-05-07,Loneliness,32.69,simulated
+2025-05-08,Loneliness,31.26,simulated
+2025-05-09,Loneliness,35.03,simulated
+2025-05-10,Loneliness,33.06,simulated
+2025-05-11,Loneliness,31.73,simulated
+2025-05-12,Loneliness,31.79,simulated
+2025-05-13,Loneliness,32.22,simulated
+2025-05-14,Loneliness,32.86,simulated
+2025-05-15,Loneliness,32.87,simulated
+2025-05-16,Loneliness,31.66,simulated
+2025-05-17,Loneliness,35.97,simulated
+2025-05-18,Loneliness,36.53,simulated
+2025-05-19,Loneliness,39.8,simulated
+2025-05-20,Loneliness,33.07,simulated
+2025-05-21,Loneliness,37.34,simulated
+2025-05-22,Loneliness,30.11,simulated
+2025-05-23,Loneliness,38.84,simulated
+2025-05-24,Loneliness,32.52,simulated
+2025-05-25,Loneliness,34.5,simulated
+2025-05-26,Loneliness,39.03,simulated
+2025-05-27,Loneliness,36.77,simulated
+2025-05-28,Loneliness,36.97,simulated
+2025-05-29,Loneliness,38.42,simulated
+2025-05-30,Loneliness,42.7,simulated
+2025-05-31,Loneliness,38.35,simulated
+2025-06-01,Loneliness,41.63,simulated
+2025-06-02,Loneliness,41.3,simulated
+2025-06-03,Loneliness,45.54,simulated
+2025-06-04,Loneliness,46.26,simulated
+2025-06-05,Loneliness,38.84,simulated
+2025-06-06,Loneliness,48.1,simulated
+2025-06-07,Loneliness,43.74,simulated
+2025-06-08,Loneliness,46.88,simulated
+2025-06-09,Loneliness,43.93,simulated
+2025-06-10,Loneliness,48.42,simulated
+2025-06-11,Loneliness,55.49,simulated
+2025-06-12,Loneliness,48.73,simulated
+2025-06-13,Loneliness,47.45,simulated
+2025-06-14,Loneliness,48.59,simulated
+2025-06-15,Loneliness,45.3,simulated
+2025-06-16,Loneliness,54.45,simulated
+2025-06-17,Loneliness,51.4,simulated
+2025-06-18,Loneliness,47.64,simulated
+2025-06-19,Loneliness,48.03,simulated
+2025-06-20,Loneliness,51.38,simulated
+2025-06-21,Loneliness,54.34,simulated
+2025-06-22,Loneliness,48.27,simulated
+2025-06-23,Loneliness,55.2,simulated
+2025-06-24,Loneliness,51.69,simulated
+2025-06-25,Loneliness,49.23,simulated
+2025-06-26,Loneliness,50.64,simulated
+2025-06-27,Loneliness,57.28,simulated
+2025-06-28,Loneliness,47.81,simulated
+2025-06-29,Loneliness,49.69,simulated
+2025-06-30,Loneliness,54.61,simulated
+2025-07-01,Loneliness,52.24,simulated
+2025-07-02,Loneliness,49.02,simulated
+2025-07-03,Loneliness,54.06,simulated
+2025-07-04,Loneliness,53.94,simulated
+2025-07-05,Loneliness,51.6,simulated
+2025-07-06,Loneliness,48.45,simulated
+2025-07-07,Loneliness,48.57,simulated
+2025-07-08,Loneliness,50.43,simulated
+2025-07-09,Loneliness,45.25,simulated
+2025-07-10,Loneliness,52.76,simulated
+2025-07-11,Loneliness,53.45,simulated
+2025-07-12,Loneliness,47.2,simulated
+2025-07-13,Loneliness,48.52,simulated
+2025-07-14,Loneliness,50.55,simulated
+2025-07-15,Loneliness,52.39,simulated
+2025-07-16,Loneliness,50.72,simulated
+2025-07-17,Loneliness,40.37,simulated
+2025-07-18,Loneliness,44.16,simulated
+2025-07-19,Loneliness,46.15,simulated
+2025-07-20,Loneliness,42.7,simulated
+2025-07-21,Loneliness,49.08,simulated
+2025-07-22,Loneliness,48.19,simulated
+2025-07-23,Loneliness,40.43,simulated
+2025-07-24,Loneliness,41.99,simulated
+2025-07-25,Loneliness,39.84,simulated
+2025-07-26,Loneliness,41.14,simulated
+2025-07-27,Loneliness,40.71,simulated
+2025-07-28,Loneliness,43.94,simulated
+2025-07-29,Loneliness,38.13,simulated
+2025-07-30,Loneliness,32.69,simulated
+2025-07-31,Loneliness,35.5,simulated
+2025-08-01,Loneliness,37.05,simulated
+2025-08-02,Loneliness,38.01,simulated
+2025-08-03,Loneliness,40.42,simulated
+2025-08-04,Loneliness,36.54,simulated
+2025-08-05,Loneliness,36.1,simulated
+2025-08-06,Loneliness,36.94,simulated
+2025-08-07,Loneliness,36.42,simulated
+2025-08-08,Loneliness,38.17,simulated
+2025-08-09,Loneliness,38.15,simulated
+2025-08-10,Loneliness,42.16,simulated
+2025-08-11,Loneliness,37.32,simulated
+2025-08-12,Loneliness,39.44,simulated
+2025-08-13,Loneliness,39.14,simulated
+2025-08-14,Loneliness,43.5,simulated
+2025-08-15,Loneliness,40.95,simulated
+2025-08-16,Loneliness,44.93,simulated
+2025-08-17,Loneliness,38.73,simulated
+2025-08-18,Loneliness,42.47,simulated
+2025-08-19,Loneliness,41.36,simulated
+2025-08-20,Loneliness,39.9,simulated
+2025-08-21,Loneliness,43.89,simulated
+2025-08-22,Loneliness,49.83,simulated
+2025-08-23,Loneliness,42.64,simulated
+2025-08-24,Loneliness,45.4,simulated
+2025-08-25,Loneliness,42.44,simulated
+2025-08-26,Loneliness,42.61,simulated
+2025-08-27,Loneliness,45.25,simulated
+2025-08-28,Loneliness,46.9,simulated
+2025-08-29,Loneliness,47.67,simulated
+2025-08-30,Loneliness,48.85,simulated
+2025-08-31,Loneliness,45.23,simulated
+2025-09-01,Loneliness,48.94,simulated
+2025-09-02,Loneliness,52.96,simulated
+2025-09-03,Loneliness,48.01,simulated
+2025-09-04,Loneliness,51.64,simulated
+2025-09-05,Loneliness,54.19,simulated
+2025-09-06,Loneliness,51.56,simulated
+2025-09-07,Loneliness,55.51,simulated
+2025-09-08,Loneliness,50.48,simulated
+2025-09-09,Loneliness,58.24,simulated
+2025-09-10,Loneliness,57.18,simulated
+2025-09-11,Loneliness,56.74,simulated
+2025-09-12,Loneliness,60.4,simulated
+2025-09-13,Loneliness,56.46,simulated
+2025-09-14,Loneliness,55.99,simulated
+2025-09-15,Loneliness,62.32,simulated
+2025-09-16,Loneliness,64.05,simulated
+2025-09-17,Loneliness,56.74,simulated
+2025-09-18,Loneliness,58.73,simulated
+2025-09-19,Loneliness,62.42,simulated
+2025-09-20,Loneliness,59.23,simulated
+2025-09-21,Loneliness,61.39,simulated
+2025-09-22,Loneliness,62.04,simulated
+2025-09-23,Loneliness,58.08,simulated
+2025-09-24,Loneliness,61.04,simulated
+2025-09-25,Loneliness,59.75,simulated
+2025-09-26,Loneliness,56.06,simulated
+2025-09-27,Loneliness,56.65,simulated
+2025-09-28,Loneliness,57.54,simulated
+2025-09-29,Loneliness,62.12,simulated
+2025-09-30,Loneliness,62.02,simulated
+2025-10-01,Loneliness,61.15,simulated
+2025-10-02,Loneliness,59.96,simulated
+2025-10-03,Loneliness,59.59,simulated
+2025-10-04,Loneliness,58.86,simulated
+2025-10-05,Loneliness,58.9,simulated
+2025-10-06,Loneliness,58.74,simulated
+2025-10-07,Loneliness,52.71,simulated
+2025-10-08,Loneliness,54.14,simulated
+2025-10-09,Loneliness,53.0,simulated
+2025-10-10,Loneliness,58.97,simulated
+2025-10-11,Loneliness,60.16,simulated
+2025-10-12,Loneliness,48.22,simulated
+2025-10-13,Loneliness,58.96,simulated
+2025-10-14,Loneliness,54.05,simulated
+2025-10-15,Loneliness,56.36,simulated
+2025-10-16,Loneliness,54.37,simulated
+2025-10-17,Loneliness,56.7,simulated
+2025-10-18,Loneliness,52.55,simulated
+2025-10-19,Loneliness,47.39,simulated
+2025-10-20,Loneliness,50.72,simulated
+2025-10-21,Loneliness,52.16,simulated
+2025-10-22,Loneliness,49.56,simulated
+2025-10-23,Loneliness,51.8,simulated
+2025-10-24,Loneliness,49.27,simulated
+2025-10-25,Loneliness,47.34,simulated
+2025-10-26,Loneliness,45.56,simulated
+2025-10-27,Loneliness,47.36,simulated
+2025-10-28,Loneliness,48.89,simulated
+2025-10-29,Loneliness,42.18,simulated
+2025-10-30,Loneliness,45.53,simulated
+2025-10-31,Loneliness,41.73,simulated
+2025-11-01,Loneliness,45.75,simulated
+2025-11-02,Loneliness,51.11,simulated
+2025-11-03,Loneliness,43.92,simulated
+2025-11-04,Loneliness,49.58,simulated
+2025-11-05,Loneliness,56.05,simulated
+2025-11-06,Loneliness,51.94,simulated
+2025-11-07,Loneliness,48.09,simulated
+2025-11-08,Loneliness,50.41,simulated
+2025-11-09,Loneliness,43.92,simulated
+2025-11-10,Loneliness,43.53,simulated
+2025-11-11,Loneliness,48.6,simulated
+2025-11-12,Loneliness,50.01,simulated
+2025-11-13,Loneliness,52.43,simulated
+2025-11-14,Loneliness,47.82,simulated
+2025-11-15,Loneliness,50.5,simulated
+2025-11-16,Loneliness,50.84,simulated
+2025-11-17,Loneliness,50.43,simulated
+2025-11-18,Loneliness,51.1,simulated
+2025-11-19,Loneliness,49.27,simulated
+2025-11-20,Loneliness,53.21,simulated
+2025-11-21,Loneliness,53.52,simulated
+2025-11-22,Loneliness,52.2,simulated
+2025-11-23,Loneliness,56.11,simulated
+2025-11-24,Loneliness,57.81,simulated
+2025-11-25,Loneliness,57.38,simulated
+2025-11-26,Loneliness,52.86,simulated
+2025-11-27,Loneliness,56.92,simulated
+2025-11-28,Loneliness,54.54,simulated
+2025-11-29,Loneliness,58.2,simulated
+2025-11-30,Loneliness,55.83,simulated
+2025-12-01,Loneliness,63.03,simulated
+2025-12-02,Loneliness,62.18,simulated
+2025-12-03,Loneliness,63.91,simulated
+2025-12-04,Loneliness,64.21,simulated
+2025-12-05,Loneliness,60.84,simulated
+2025-12-06,Loneliness,60.95,simulated
+2025-12-07,Loneliness,68.01,simulated
+2025-12-08,Loneliness,62.82,simulated
+2025-12-09,Loneliness,59.76,simulated
+2025-12-10,Loneliness,67.33,simulated
+2025-12-11,Loneliness,65.2,simulated
+2025-12-12,Loneliness,69.71,simulated
+2025-12-13,Loneliness,66.31,simulated
+2025-12-14,Loneliness,65.88,simulated
+2025-12-15,Loneliness,70.85,simulated
+2025-12-16,Loneliness,61.94,simulated
+2025-12-17,Loneliness,65.06,simulated
+2025-12-18,Loneliness,64.37,simulated
+2025-12-19,Loneliness,60.62,simulated
+2025-12-20,Loneliness,69.96,simulated
+2025-12-21,Loneliness,65.77,simulated
+2025-12-22,Loneliness,70.22,simulated
+2025-12-23,Loneliness,68.69,simulated
+2025-12-24,Loneliness,69.33,simulated
+2025-12-25,Loneliness,66.09,simulated
+2025-12-26,Loneliness,65.07,simulated
+2025-12-27,Loneliness,67.5,simulated
+2025-12-28,Loneliness,69.83,simulated
+2025-12-29,Loneliness,66.72,simulated
+2025-12-30,Loneliness,64.54,simulated
+2025-12-31,Loneliness,62.78,simulated
+2025-01-01,Relationships,32.74,simulated
+2025-01-02,Relationships,30.01,simulated
+2025-01-03,Relationships,30.99,simulated
+2025-01-04,Relationships,30.02,simulated
+2025-01-05,Relationships,28.94,simulated
+2025-01-06,Relationships,30.7,simulated
+2025-01-07,Relationships,31.04,simulated
+2025-01-08,Relationships,34.83,simulated
+2025-01-09,Relationships,30.79,simulated
+2025-01-10,Relationships,32.89,simulated
+2025-01-11,Relationships,25.26,simulated
+2025-01-12,Relationships,22.54,simulated
+2025-01-13,Relationships,26.95,simulated
+2025-01-14,Relationships,29.25,simulated
+2025-01-15,Relationships,28.48,simulated
+2025-01-16,Relationships,29.75,simulated
+2025-01-17,Relationships,18.27,simulated
+2025-01-18,Relationships,29.44,simulated
+2025-01-19,Relationships,26.51,simulated
+2025-01-20,Relationships,20.74,simulated
+2025-01-21,Relationships,27.45,simulated
+2025-01-22,Relationships,25.72,simulated
+2025-01-23,Relationships,26.34,simulated
+2025-01-24,Relationships,28.2,simulated
+2025-01-25,Relationships,26.55,simulated
+2025-01-26,Relationships,20.94,simulated
+2025-01-27,Relationships,25.06,simulated
+2025-01-28,Relationships,20.8,simulated
+2025-01-29,Relationships,27.81,simulated
+2025-01-30,Relationships,30.31,simulated
+2025-01-31,Relationships,22.67,simulated
+2025-02-01,Relationships,24.7,simulated
+2025-02-02,Relationships,24.42,simulated
+2025-02-03,Relationships,26.1,simulated
+2025-02-04,Relationships,29.12,simulated
+2025-02-05,Relationships,27.01,simulated
+2025-02-06,Relationships,30.77,simulated
+2025-02-07,Relationships,32.52,simulated
+2025-02-08,Relationships,33.16,simulated
+2025-02-09,Relationships,27.06,simulated
+2025-02-10,Relationships,35.15,simulated
+2025-02-11,Relationships,35.98,simulated
+2025-02-12,Relationships,36.86,simulated
+2025-02-13,Relationships,32.35,simulated
+2025-02-14,Relationships,31.2,simulated
+2025-02-15,Relationships,31.15,simulated
+2025-02-16,Relationships,31.44,simulated
+2025-02-17,Relationships,35.44,simulated
+2025-02-18,Relationships,38.6,simulated
+2025-02-19,Relationships,40.62,simulated
+2025-02-20,Relationships,35.89,simulated
+2025-02-21,Relationships,37.87,simulated
+2025-02-22,Relationships,38.3,simulated
+2025-02-23,Relationships,37.32,simulated
+2025-02-24,Relationships,42.03,simulated
+2025-02-25,Relationships,41.48,simulated
+2025-02-26,Relationships,41.38,simulated
+2025-02-27,Relationships,42.56,simulated
+2025-02-28,Relationships,43.84,simulated
+2025-03-01,Relationships,44.3,simulated
+2025-03-02,Relationships,40.42,simulated
+2025-03-03,Relationships,46.05,simulated
+2025-03-04,Relationships,44.51,simulated
+2025-03-05,Relationships,42.8,simulated
+2025-03-06,Relationships,45.13,simulated
+2025-03-07,Relationships,45.75,simulated
+2025-03-08,Relationships,48.21,simulated
+2025-03-09,Relationships,42.04,simulated
+2025-03-10,Relationships,49.32,simulated
+2025-03-11,Relationships,45.55,simulated
+2025-03-12,Relationships,44.06,simulated
+2025-03-13,Relationships,44.02,simulated
+2025-03-14,Relationships,42.65,simulated
+2025-03-15,Relationships,40.41,simulated
+2025-03-16,Relationships,47.6,simulated
+2025-03-17,Relationships,51.42,simulated
+2025-03-18,Relationships,40.49,simulated
+2025-03-19,Relationships,42.32,simulated
+2025-03-20,Relationships,47.23,simulated
+2025-03-21,Relationships,44.6,simulated
+2025-03-22,Relationships,46.98,simulated
+2025-03-23,Relationships,43.88,simulated
+2025-03-24,Relationships,42.12,simulated
+2025-03-25,Relationships,42.84,simulated
+2025-03-26,Relationships,36.0,simulated
+2025-03-27,Relationships,39.33,simulated
+2025-03-28,Relationships,45.2,simulated
+2025-03-29,Relationships,45.5,simulated
+2025-03-30,Relationships,45.71,simulated
+2025-03-31,Relationships,42.37,simulated
+2025-04-01,Relationships,33.82,simulated
+2025-04-02,Relationships,38.22,simulated
+2025-04-03,Relationships,43.64,simulated
+2025-04-04,Relationships,44.07,simulated
+2025-04-05,Relationships,42.83,simulated
+2025-04-06,Relationships,37.57,simulated
+2025-04-07,Relationships,33.91,simulated
+2025-04-08,Relationships,37.27,simulated
+2025-04-09,Relationships,37.02,simulated
+2025-04-10,Relationships,41.26,simulated
+2025-04-11,Relationships,36.86,simulated
+2025-04-12,Relationships,35.85,simulated
+2025-04-13,Relationships,35.68,simulated
+2025-04-14,Relationships,36.34,simulated
+2025-04-15,Relationships,36.72,simulated
+2025-04-16,Relationships,32.4,simulated
+2025-04-17,Relationships,31.17,simulated
+2025-04-18,Relationships,38.25,simulated
+2025-04-19,Relationships,29.05,simulated
+2025-04-20,Relationships,38.75,simulated
+2025-04-21,Relationships,28.0,simulated
+2025-04-22,Relationships,31.92,simulated
+2025-04-23,Relationships,36.57,simulated
+2025-04-24,Relationships,33.67,simulated
+2025-04-25,Relationships,29.77,simulated
+2025-04-26,Relationships,35.09,simulated
+2025-04-27,Relationships,34.15,simulated
+2025-04-28,Relationships,33.47,simulated
+2025-04-29,Relationships,32.45,simulated
+2025-04-30,Relationships,34.47,simulated
+2025-05-01,Relationships,33.11,simulated
+2025-05-02,Relationships,42.48,simulated
+2025-05-03,Relationships,34.81,simulated
+2025-05-04,Relationships,34.8,simulated
+2025-05-05,Relationships,34.72,simulated
+2025-05-06,Relationships,42.13,simulated
+2025-05-07,Relationships,32.36,simulated
+2025-05-08,Relationships,38.86,simulated
+2025-05-09,Relationships,37.6,simulated
+2025-05-10,Relationships,34.6,simulated
+2025-05-11,Relationships,36.99,simulated
+2025-05-12,Relationships,41.0,simulated
+2025-05-13,Relationships,38.06,simulated
+2025-05-14,Relationships,42.06,simulated
+2025-05-15,Relationships,47.1,simulated
+2025-05-16,Relationships,43.07,simulated
+2025-05-17,Relationships,38.85,simulated
+2025-05-18,Relationships,41.32,simulated
+2025-05-19,Relationships,43.66,simulated
+2025-05-20,Relationships,44.11,simulated
+2025-05-21,Relationships,46.26,simulated
+2025-05-22,Relationships,47.38,simulated
+2025-05-23,Relationships,52.26,simulated
+2025-05-24,Relationships,47.67,simulated
+2025-05-25,Relationships,44.82,simulated
+2025-05-26,Relationships,52.32,simulated
+2025-05-27,Relationships,53.2,simulated
+2025-05-28,Relationships,50.65,simulated
+2025-05-29,Relationships,49.72,simulated
+2025-05-30,Relationships,52.81,simulated
+2025-05-31,Relationships,50.76,simulated
+2025-06-01,Relationships,45.65,simulated
+2025-06-02,Relationships,53.9,simulated
+2025-06-03,Relationships,55.24,simulated
+2025-06-04,Relationships,57.21,simulated
+2025-06-05,Relationships,50.98,simulated
+2025-06-06,Relationships,54.1,simulated
+2025-06-07,Relationships,54.38,simulated
+2025-06-08,Relationships,54.06,simulated
+2025-06-09,Relationships,54.29,simulated
+2025-06-10,Relationships,54.15,simulated
+2025-06-11,Relationships,54.73,simulated
+2025-06-12,Relationships,56.33,simulated
+2025-06-13,Relationships,57.75,simulated
+2025-06-14,Relationships,51.76,simulated
+2025-06-15,Relationships,53.42,simulated
+2025-06-16,Relationships,52.53,simulated
+2025-06-17,Relationships,51.94,simulated
+2025-06-18,Relationships,48.58,simulated
+2025-06-19,Relationships,53.27,simulated
+2025-06-20,Relationships,54.37,simulated
+2025-06-21,Relationships,52.18,simulated
+2025-06-22,Relationships,52.3,simulated
+2025-06-23,Relationships,53.23,simulated
+2025-06-24,Relationships,55.84,simulated
+2025-06-25,Relationships,49.96,simulated
+2025-06-26,Relationships,47.3,simulated
+2025-06-27,Relationships,50.12,simulated
+2025-06-28,Relationships,55.6,simulated
+2025-06-29,Relationships,46.02,simulated
+2025-06-30,Relationships,51.0,simulated
+2025-07-01,Relationships,52.06,simulated
+2025-07-02,Relationships,41.03,simulated
+2025-07-03,Relationships,48.89,simulated
+2025-07-04,Relationships,49.01,simulated
+2025-07-05,Relationships,45.94,simulated
+2025-07-06,Relationships,44.35,simulated
+2025-07-07,Relationships,44.08,simulated
+2025-07-08,Relationships,44.45,simulated
+2025-07-09,Relationships,44.12,simulated
+2025-07-10,Relationships,43.16,simulated
+2025-07-11,Relationships,43.23,simulated
+2025-07-12,Relationships,47.49,simulated
+2025-07-13,Relationships,39.95,simulated
+2025-07-14,Relationships,38.05,simulated
+2025-07-15,Relationships,46.66,simulated
+2025-07-16,Relationships,42.22,simulated
+2025-07-17,Relationships,41.43,simulated
+2025-07-18,Relationships,42.09,simulated
+2025-07-19,Relationships,42.92,simulated
+2025-07-20,Relationships,40.62,simulated
+2025-07-21,Relationships,43.65,simulated
+2025-07-22,Relationships,39.23,simulated
+2025-07-23,Relationships,41.22,simulated
+2025-07-24,Relationships,35.54,simulated
+2025-07-25,Relationships,45.79,simulated
+2025-07-26,Relationships,41.88,simulated
+2025-07-27,Relationships,44.59,simulated
+2025-07-28,Relationships,44.22,simulated
+2025-07-29,Relationships,44.68,simulated
+2025-07-30,Relationships,43.29,simulated
+2025-07-31,Relationships,44.8,simulated
+2025-08-01,Relationships,41.11,simulated
+2025-08-02,Relationships,40.87,simulated
+2025-08-03,Relationships,44.5,simulated
+2025-08-04,Relationships,43.21,simulated
+2025-08-05,Relationships,50.01,simulated
+2025-08-06,Relationships,47.37,simulated
+2025-08-07,Relationships,44.63,simulated
+2025-08-08,Relationships,46.52,simulated
+2025-08-09,Relationships,48.31,simulated
+2025-08-10,Relationships,48.3,simulated
+2025-08-11,Relationships,49.93,simulated
+2025-08-12,Relationships,49.95,simulated
+2025-08-13,Relationships,46.21,simulated
+2025-08-14,Relationships,44.57,simulated
+2025-08-15,Relationships,50.55,simulated
+2025-08-16,Relationships,54.0,simulated
+2025-08-17,Relationships,51.89,simulated
+2025-08-18,Relationships,57.33,simulated
+2025-08-19,Relationships,54.13,simulated
+2025-08-20,Relationships,58.98,simulated
+2025-08-21,Relationships,58.99,simulated
+2025-08-22,Relationships,59.3,simulated
+2025-08-23,Relationships,53.13,simulated
+2025-08-24,Relationships,57.37,simulated
+2025-08-25,Relationships,61.54,simulated
+2025-08-26,Relationships,59.23,simulated
+2025-08-27,Relationships,60.58,simulated
+2025-08-28,Relationships,55.24,simulated
+2025-08-29,Relationships,65.61,simulated
+2025-08-30,Relationships,57.9,simulated
+2025-08-31,Relationships,54.69,simulated
+2025-09-01,Relationships,59.97,simulated
+2025-09-02,Relationships,54.01,simulated
+2025-09-03,Relationships,58.38,simulated
+2025-09-04,Relationships,69.56,simulated
+2025-09-05,Relationships,60.95,simulated
+2025-09-06,Relationships,57.98,simulated
+2025-09-07,Relationships,62.48,simulated
+2025-09-08,Relationships,59.8,simulated
+2025-09-09,Relationships,65.15,simulated
+2025-09-10,Relationships,59.9,simulated
+2025-09-11,Relationships,63.36,simulated
+2025-09-12,Relationships,59.05,simulated
+2025-09-13,Relationships,70.19,simulated
+2025-09-14,Relationships,63.77,simulated
+2025-09-15,Relationships,61.66,simulated
+2025-09-16,Relationships,61.01,simulated
+2025-09-17,Relationships,60.0,simulated
+2025-09-18,Relationships,59.11,simulated
+2025-09-19,Relationships,58.74,simulated
+2025-09-20,Relationships,65.82,simulated
+2025-09-21,Relationships,58.78,simulated
+2025-09-22,Relationships,53.68,simulated
+2025-09-23,Relationships,56.18,simulated
+2025-09-24,Relationships,62.06,simulated
+2025-09-25,Relationships,58.09,simulated
+2025-09-26,Relationships,58.01,simulated
+2025-09-27,Relationships,61.47,simulated
+2025-09-28,Relationships,55.18,simulated
+2025-09-29,Relationships,58.94,simulated
+2025-09-30,Relationships,54.58,simulated
+2025-10-01,Relationships,57.85,simulated
+2025-10-02,Relationships,54.48,simulated
+2025-10-03,Relationships,54.48,simulated
+2025-10-04,Relationships,57.21,simulated
+2025-10-05,Relationships,56.56,simulated
+2025-10-06,Relationships,53.4,simulated
+2025-10-07,Relationships,52.07,simulated
+2025-10-08,Relationships,57.89,simulated
+2025-10-09,Relationships,54.49,simulated
+2025-10-10,Relationships,51.2,simulated
+2025-10-11,Relationships,50.1,simulated
+2025-10-12,Relationships,54.84,simulated
+2025-10-13,Relationships,51.84,simulated
+2025-10-14,Relationships,50.77,simulated
+2025-10-15,Relationships,51.4,simulated
+2025-10-16,Relationships,51.9,simulated
+2025-10-17,Relationships,50.58,simulated
+2025-10-18,Relationships,54.27,simulated
+2025-10-19,Relationships,54.37,simulated
+2025-10-20,Relationships,52.17,simulated
+2025-10-21,Relationships,54.71,simulated
+2025-10-22,Relationships,50.67,simulated
+2025-10-23,Relationships,52.81,simulated
+2025-10-24,Relationships,53.88,simulated
+2025-10-25,Relationships,54.09,simulated
+2025-10-26,Relationships,53.99,simulated
+2025-10-27,Relationships,53.39,simulated
+2025-10-28,Relationships,57.65,simulated
+2025-10-29,Relationships,50.48,simulated
+2025-10-30,Relationships,51.99,simulated
+2025-10-31,Relationships,52.2,simulated
+2025-11-01,Relationships,52.16,simulated
+2025-11-02,Relationships,47.75,simulated
+2025-11-03,Relationships,58.32,simulated
+2025-11-04,Relationships,51.63,simulated
+2025-11-05,Relationships,55.75,simulated
+2025-11-06,Relationships,51.53,simulated
+2025-11-07,Relationships,58.23,simulated
+2025-11-08,Relationships,54.61,simulated
+2025-11-09,Relationships,54.17,simulated
+2025-11-10,Relationships,58.78,simulated
+2025-11-11,Relationships,56.74,simulated
+2025-11-12,Relationships,57.76,simulated
+2025-11-13,Relationships,60.65,simulated
+2025-11-14,Relationships,63.18,simulated
+2025-11-15,Relationships,58.98,simulated
+2025-11-16,Relationships,59.11,simulated
+2025-11-17,Relationships,62.8,simulated
+2025-11-18,Relationships,64.98,simulated
+2025-11-19,Relationships,68.38,simulated
+2025-11-20,Relationships,61.39,simulated
+2025-11-21,Relationships,64.24,simulated
+2025-11-22,Relationships,69.3,simulated
+2025-11-23,Relationships,72.25,simulated
+2025-11-24,Relationships,63.89,simulated
+2025-11-25,Relationships,65.16,simulated
+2025-11-26,Relationships,69.0,simulated
+2025-11-27,Relationships,66.58,simulated
+2025-11-28,Relationships,66.46,simulated
+2025-11-29,Relationships,69.86,simulated
+2025-11-30,Relationships,74.13,simulated
+2025-12-01,Relationships,65.88,simulated
+2025-12-02,Relationships,74.59,simulated
+2025-12-03,Relationships,68.62,simulated
+2025-12-04,Relationships,71.59,simulated
+2025-12-05,Relationships,75.5,simulated
+2025-12-06,Relationships,71.84,simulated
+2025-12-07,Relationships,70.06,simulated
+2025-12-08,Relationships,73.17,simulated
+2025-12-09,Relationships,70.51,simulated
+2025-12-10,Relationships,72.57,simulated
+2025-12-11,Relationships,70.34,simulated
+2025-12-12,Relationships,73.44,simulated
+2025-12-13,Relationships,66.54,simulated
+2025-12-14,Relationships,67.51,simulated
+2025-12-15,Relationships,66.13,simulated
+2025-12-16,Relationships,69.95,simulated
+2025-12-17,Relationships,65.27,simulated
+2025-12-18,Relationships,67.49,simulated
+2025-12-19,Relationships,65.92,simulated
+2025-12-20,Relationships,73.34,simulated
+2025-12-21,Relationships,65.56,simulated
+2025-12-22,Relationships,64.28,simulated
+2025-12-23,Relationships,68.48,simulated
+2025-12-24,Relationships,72.37,simulated
+2025-12-25,Relationships,66.52,simulated
+2025-12-26,Relationships,66.31,simulated
+2025-12-27,Relationships,69.84,simulated
+2025-12-28,Relationships,68.14,simulated
+2025-12-29,Relationships,66.32,simulated
+2025-12-30,Relationships,62.83,simulated
+2025-12-31,Relationships,65.49,simulated
+2025-01-01,Procrastination,22.86,simulated
+2025-01-02,Procrastination,24.83,simulated
+2025-01-03,Procrastination,30.78,simulated
+2025-01-04,Procrastination,30.2,simulated
+2025-01-05,Procrastination,27.46,simulated
+2025-01-06,Procrastination,20.24,simulated
+2025-01-07,Procrastination,22.33,simulated
+2025-01-08,Procrastination,23.87,simulated
+2025-01-09,Procrastination,25.4,simulated
+2025-01-10,Procrastination,22.2,simulated
+2025-01-11,Procrastination,25.28,simulated
+2025-01-12,Procrastination,31.44,simulated
+2025-01-13,Procrastination,27.49,simulated
+2025-01-14,Procrastination,27.13,simulated
+2025-01-15,Procrastination,23.65,simulated
+2025-01-16,Procrastination,22.06,simulated
+2025-01-17,Procrastination,23.59,simulated
+2025-01-18,Procrastination,22.58,simulated
+2025-01-19,Procrastination,28.22,simulated
+2025-01-20,Procrastination,29.55,simulated
+2025-01-21,Procrastination,25.94,simulated
+2025-01-22,Procrastination,29.75,simulated
+2025-01-23,Procrastination,34.21,simulated
+2025-01-24,Procrastination,36.2,simulated
+2025-01-25,Procrastination,33.19,simulated
+2025-01-26,Procrastination,30.93,simulated
+2025-01-27,Procrastination,34.26,simulated
+2025-01-28,Procrastination,36.71,simulated
+2025-01-29,Procrastination,27.25,simulated
+2025-01-30,Procrastination,38.36,simulated
+2025-01-31,Procrastination,32.92,simulated
+2025-02-01,Procrastination,33.61,simulated
+2025-02-02,Procrastination,34.81,simulated
+2025-02-03,Procrastination,37.49,simulated
+2025-02-04,Procrastination,33.86,simulated
+2025-02-05,Procrastination,36.99,simulated
+2025-02-06,Procrastination,40.07,simulated
+2025-02-07,Procrastination,39.79,simulated
+2025-02-08,Procrastination,40.91,simulated
+2025-02-09,Procrastination,39.41,simulated
+2025-02-10,Procrastination,43.06,simulated
+2025-02-11,Procrastination,44.73,simulated
+2025-02-12,Procrastination,45.11,simulated
+2025-02-13,Procrastination,43.94,simulated
+2025-02-14,Procrastination,45.98,simulated
+2025-02-15,Procrastination,46.26,simulated
+2025-02-16,Procrastination,52.13,simulated
+2025-02-17,Procrastination,48.17,simulated
+2025-02-18,Procrastination,44.64,simulated
+2025-02-19,Procrastination,42.52,simulated
+2025-02-20,Procrastination,44.79,simulated
+2025-02-21,Procrastination,44.86,simulated
+2025-02-22,Procrastination,47.64,simulated
+2025-02-23,Procrastination,44.21,simulated
+2025-02-24,Procrastination,50.06,simulated
+2025-02-25,Procrastination,42.44,simulated
+2025-02-26,Procrastination,41.8,simulated
+2025-02-27,Procrastination,46.35,simulated
+2025-02-28,Procrastination,44.24,simulated
+2025-03-01,Procrastination,42.96,simulated
+2025-03-02,Procrastination,44.76,simulated
+2025-03-03,Procrastination,44.29,simulated
+2025-03-04,Procrastination,46.47,simulated
+2025-03-05,Procrastination,44.41,simulated
+2025-03-06,Procrastination,44.45,simulated
+2025-03-07,Procrastination,45.82,simulated
+2025-03-08,Procrastination,48.61,simulated
+2025-03-09,Procrastination,49.68,simulated
+2025-03-10,Procrastination,45.39,simulated
+2025-03-11,Procrastination,45.28,simulated
+2025-03-12,Procrastination,43.69,simulated
+2025-03-13,Procrastination,45.29,simulated
+2025-03-14,Procrastination,44.62,simulated
+2025-03-15,Procrastination,47.0,simulated
+2025-03-16,Procrastination,36.93,simulated
+2025-03-17,Procrastination,41.45,simulated
+2025-03-18,Procrastination,42.72,simulated
+2025-03-19,Procrastination,41.17,simulated
+2025-03-20,Procrastination,37.97,simulated
+2025-03-21,Procrastination,36.44,simulated
+2025-03-22,Procrastination,42.3,simulated
+2025-03-23,Procrastination,37.17,simulated
+2025-03-24,Procrastination,33.74,simulated
+2025-03-25,Procrastination,41.14,simulated
+2025-03-26,Procrastination,39.54,simulated
+2025-03-27,Procrastination,37.42,simulated
+2025-03-28,Procrastination,34.65,simulated
+2025-03-29,Procrastination,36.7,simulated
+2025-03-30,Procrastination,40.36,simulated
+2025-03-31,Procrastination,31.56,simulated
+2025-04-01,Procrastination,31.43,simulated
+2025-04-02,Procrastination,33.99,simulated
+2025-04-03,Procrastination,35.58,simulated
+2025-04-04,Procrastination,33.99,simulated
+2025-04-05,Procrastination,37.26,simulated
+2025-04-06,Procrastination,38.48,simulated
+2025-04-07,Procrastination,35.97,simulated
+2025-04-08,Procrastination,36.77,simulated
+2025-04-09,Procrastination,35.91,simulated
+2025-04-10,Procrastination,35.15,simulated
+2025-04-11,Procrastination,31.32,simulated
+2025-04-12,Procrastination,32.23,simulated
+2025-04-13,Procrastination,31.41,simulated
+2025-04-14,Procrastination,35.21,simulated
+2025-04-15,Procrastination,36.58,simulated
+2025-04-16,Procrastination,31.81,simulated
+2025-04-17,Procrastination,36.68,simulated
+2025-04-18,Procrastination,34.17,simulated
+2025-04-19,Procrastination,33.96,simulated
+2025-04-20,Procrastination,35.7,simulated
+2025-04-21,Procrastination,34.66,simulated
+2025-04-22,Procrastination,40.31,simulated
+2025-04-23,Procrastination,38.48,simulated
+2025-04-24,Procrastination,41.96,simulated
+2025-04-25,Procrastination,38.73,simulated
+2025-04-26,Procrastination,39.41,simulated
+2025-04-27,Procrastination,46.84,simulated
+2025-04-28,Procrastination,36.96,simulated
+2025-04-29,Procrastination,46.31,simulated
+2025-04-30,Procrastination,48.06,simulated
+2025-05-01,Procrastination,46.04,simulated
+2025-05-02,Procrastination,43.4,simulated
+2025-05-03,Procrastination,49.33,simulated
+2025-05-04,Procrastination,44.75,simulated
+2025-05-05,Procrastination,44.25,simulated
+2025-05-06,Procrastination,45.86,simulated
+2025-05-07,Procrastination,45.97,simulated
+2025-05-08,Procrastination,45.48,simulated
+2025-05-09,Procrastination,52.28,simulated
+2025-05-10,Procrastination,47.24,simulated
+2025-05-11,Procrastination,50.07,simulated
+2025-05-12,Procrastination,46.41,simulated
+2025-05-13,Procrastination,51.39,simulated
+2025-05-14,Procrastination,48.37,simulated
+2025-05-15,Procrastination,48.8,simulated
+2025-05-16,Procrastination,52.5,simulated
+2025-05-17,Procrastination,56.45,simulated
+2025-05-18,Procrastination,55.02,simulated
+2025-05-19,Procrastination,55.61,simulated
+2025-05-20,Procrastination,54.05,simulated
+2025-05-21,Procrastination,53.75,simulated
+2025-05-22,Procrastination,57.41,simulated
+2025-05-23,Procrastination,53.6,simulated
+2025-05-24,Procrastination,57.99,simulated
+2025-05-25,Procrastination,59.37,simulated
+2025-05-26,Procrastination,53.27,simulated
+2025-05-27,Procrastination,53.8,simulated
+2025-05-28,Procrastination,54.29,simulated
+2025-05-29,Procrastination,51.54,simulated
+2025-05-30,Procrastination,54.51,simulated
+2025-05-31,Procrastination,59.76,simulated
+2025-06-01,Procrastination,52.62,simulated
+2025-06-02,Procrastination,59.6,simulated
+2025-06-03,Procrastination,54.15,simulated
+2025-06-04,Procrastination,61.59,simulated
+2025-06-05,Procrastination,52.97,simulated
+2025-06-06,Procrastination,54.31,simulated
+2025-06-07,Procrastination,51.72,simulated
+2025-06-08,Procrastination,52.07,simulated
+2025-06-09,Procrastination,57.8,simulated
+2025-06-10,Procrastination,54.84,simulated
+2025-06-11,Procrastination,56.12,simulated
+2025-06-12,Procrastination,48.68,simulated
+2025-06-13,Procrastination,54.17,simulated
+2025-06-14,Procrastination,48.86,simulated
+2025-06-15,Procrastination,47.32,simulated
+2025-06-16,Procrastination,51.6,simulated
+2025-06-17,Procrastination,51.11,simulated
+2025-06-18,Procrastination,50.13,simulated
+2025-06-19,Procrastination,51.67,simulated
+2025-06-20,Procrastination,51.68,simulated
+2025-06-21,Procrastination,53.03,simulated
+2025-06-22,Procrastination,44.61,simulated
+2025-06-23,Procrastination,52.26,simulated
+2025-06-24,Procrastination,52.99,simulated
+2025-06-25,Procrastination,45.85,simulated
+2025-06-26,Procrastination,41.57,simulated
+2025-06-27,Procrastination,42.07,simulated
+2025-06-28,Procrastination,44.5,simulated
+2025-06-29,Procrastination,51.63,simulated
+2025-06-30,Procrastination,45.36,simulated
+2025-07-01,Procrastination,43.21,simulated
+2025-07-02,Procrastination,42.78,simulated
+2025-07-03,Procrastination,40.69,simulated
+2025-07-04,Procrastination,47.13,simulated
+2025-07-05,Procrastination,44.12,simulated
+2025-07-06,Procrastination,50.61,simulated
+2025-07-07,Procrastination,46.16,simulated
+2025-07-08,Procrastination,46.76,simulated
+2025-07-09,Procrastination,43.58,simulated
+2025-07-10,Procrastination,41.11,simulated
+2025-07-11,Procrastination,41.87,simulated
+2025-07-12,Procrastination,40.54,simulated
+2025-07-13,Procrastination,47.57,simulated
+2025-07-14,Procrastination,43.91,simulated
+2025-07-15,Procrastination,48.19,simulated
+2025-07-16,Procrastination,46.05,simulated
+2025-07-17,Procrastination,45.1,simulated
+2025-07-18,Procrastination,42.84,simulated
+2025-07-19,Procrastination,47.66,simulated
+2025-07-20,Procrastination,46.54,simulated
+2025-07-21,Procrastination,50.38,simulated
+2025-07-22,Procrastination,46.02,simulated
+2025-07-23,Procrastination,50.54,simulated
+2025-07-24,Procrastination,54.16,simulated
+2025-07-25,Procrastination,50.63,simulated
+2025-07-26,Procrastination,52.76,simulated
+2025-07-27,Procrastination,52.73,simulated
+2025-07-28,Procrastination,57.33,simulated
+2025-07-29,Procrastination,53.39,simulated
+2025-07-30,Procrastination,55.02,simulated
+2025-07-31,Procrastination,53.46,simulated
+2025-08-01,Procrastination,51.91,simulated
+2025-08-02,Procrastination,51.27,simulated
+2025-08-03,Procrastination,59.35,simulated
+2025-08-04,Procrastination,53.18,simulated
+2025-08-05,Procrastination,59.09,simulated
+2025-08-06,Procrastination,58.75,simulated
+2025-08-07,Procrastination,60.88,simulated
+2025-08-08,Procrastination,57.2,simulated
+2025-08-09,Procrastination,56.97,simulated
+2025-08-10,Procrastination,61.06,simulated
+2025-08-11,Procrastination,59.6,simulated
+2025-08-12,Procrastination,57.32,simulated
+2025-08-13,Procrastination,67.34,simulated
+2025-08-14,Procrastination,59.63,simulated
+2025-08-15,Procrastination,59.48,simulated
+2025-08-16,Procrastination,62.15,simulated
+2025-08-17,Procrastination,67.02,simulated
+2025-08-18,Procrastination,57.12,simulated
+2025-08-19,Procrastination,67.45,simulated
+2025-08-20,Procrastination,61.49,simulated
+2025-08-21,Procrastination,65.26,simulated
+2025-08-22,Procrastination,62.64,simulated
+2025-08-23,Procrastination,70.82,simulated
+2025-08-24,Procrastination,65.34,simulated
+2025-08-25,Procrastination,62.94,simulated
+2025-08-26,Procrastination,64.21,simulated
+2025-08-27,Procrastination,65.39,simulated
+2025-08-28,Procrastination,65.63,simulated
+2025-08-29,Procrastination,66.35,simulated
+2025-08-30,Procrastination,64.93,simulated
+2025-08-31,Procrastination,60.67,simulated
+2025-09-01,Procrastination,63.61,simulated
+2025-09-02,Procrastination,66.25,simulated
+2025-09-03,Procrastination,62.18,simulated
+2025-09-04,Procrastination,65.94,simulated
+2025-09-05,Procrastination,63.73,simulated
+2025-09-06,Procrastination,62.66,simulated
+2025-09-07,Procrastination,66.55,simulated
+2025-09-08,Procrastination,57.38,simulated
+2025-09-09,Procrastination,60.19,simulated
+2025-09-10,Procrastination,65.5,simulated
+2025-09-11,Procrastination,66.88,simulated
+2025-09-12,Procrastination,67.81,simulated
+2025-09-13,Procrastination,60.66,simulated
+2025-09-14,Procrastination,61.44,simulated
+2025-09-15,Procrastination,62.06,simulated
+2025-09-16,Procrastination,62.98,simulated
+2025-09-17,Procrastination,59.63,simulated
+2025-09-18,Procrastination,61.02,simulated
+2025-09-19,Procrastination,59.18,simulated
+2025-09-20,Procrastination,58.93,simulated
+2025-09-21,Procrastination,54.18,simulated
+2025-09-22,Procrastination,55.54,simulated
+2025-09-23,Procrastination,54.56,simulated
+2025-09-24,Procrastination,52.19,simulated
+2025-09-25,Procrastination,50.44,simulated
+2025-09-26,Procrastination,53.8,simulated
+2025-09-27,Procrastination,53.97,simulated
+2025-09-28,Procrastination,54.8,simulated
+2025-09-29,Procrastination,55.9,simulated
+2025-09-30,Procrastination,54.59,simulated
+2025-10-01,Procrastination,53.07,simulated
+2025-10-02,Procrastination,50.94,simulated
+2025-10-03,Procrastination,56.2,simulated
+2025-10-04,Procrastination,53.19,simulated
+2025-10-05,Procrastination,52.15,simulated
+2025-10-06,Procrastination,52.89,simulated
+2025-10-07,Procrastination,51.29,simulated
+2025-10-08,Procrastination,51.97,simulated
+2025-10-09,Procrastination,51.99,simulated
+2025-10-10,Procrastination,52.96,simulated
+2025-10-11,Procrastination,55.99,simulated
+2025-10-12,Procrastination,55.47,simulated
+2025-10-13,Procrastination,59.15,simulated
+2025-10-14,Procrastination,58.45,simulated
+2025-10-15,Procrastination,61.03,simulated
+2025-10-16,Procrastination,57.21,simulated
+2025-10-17,Procrastination,57.57,simulated
+2025-10-18,Procrastination,54.92,simulated
+2025-10-19,Procrastination,59.33,simulated
+2025-10-20,Procrastination,55.38,simulated
+2025-10-21,Procrastination,53.46,simulated
+2025-10-22,Procrastination,63.0,simulated
+2025-10-23,Procrastination,55.24,simulated
+2025-10-24,Procrastination,60.9,simulated
+2025-10-25,Procrastination,57.55,simulated
+2025-10-26,Procrastination,64.2,simulated
+2025-10-27,Procrastination,65.24,simulated
+2025-10-28,Procrastination,63.69,simulated
+2025-10-29,Procrastination,66.49,simulated
+2025-10-30,Procrastination,63.43,simulated
+2025-10-31,Procrastination,70.77,simulated
+2025-11-01,Procrastination,66.97,simulated
+2025-11-02,Procrastination,62.69,simulated
+2025-11-03,Procrastination,66.25,simulated
+2025-11-04,Procrastination,66.22,simulated
+2025-11-05,Procrastination,66.56,simulated
+2025-11-06,Procrastination,62.95,simulated
+2025-11-07,Procrastination,69.68,simulated
+2025-11-08,Procrastination,64.94,simulated
+2025-11-09,Procrastination,62.08,simulated
+2025-11-10,Procrastination,69.16,simulated
+2025-11-11,Procrastination,68.44,simulated
+2025-11-12,Procrastination,68.6,simulated
+2025-11-13,Procrastination,62.33,simulated
+2025-11-14,Procrastination,69.5,simulated
+2025-11-15,Procrastination,71.92,simulated
+2025-11-16,Procrastination,70.9,simulated
+2025-11-17,Procrastination,74.28,simulated
+2025-11-18,Procrastination,77.58,simulated
+2025-11-19,Procrastination,75.19,simulated
+2025-11-20,Procrastination,76.93,simulated
+2025-11-21,Procrastination,77.35,simulated
+2025-11-22,Procrastination,71.09,simulated
+2025-11-23,Procrastination,75.56,simulated
+2025-11-24,Procrastination,77.28,simulated
+2025-11-25,Procrastination,73.0,simulated
+2025-11-26,Procrastination,71.91,simulated
+2025-11-27,Procrastination,75.81,simulated
+2025-11-28,Procrastination,69.67,simulated
+2025-11-29,Procrastination,70.72,simulated
+2025-11-30,Procrastination,71.81,simulated
+2025-12-01,Procrastination,74.96,simulated
+2025-12-02,Procrastination,74.03,simulated
+2025-12-03,Procrastination,76.2,simulated
+2025-12-04,Procrastination,70.05,simulated
+2025-12-05,Procrastination,69.56,simulated
+2025-12-06,Procrastination,73.72,simulated
+2025-12-07,Procrastination,69.38,simulated
+2025-12-08,Procrastination,69.58,simulated
+2025-12-09,Procrastination,65.42,simulated
+2025-12-10,Procrastination,71.44,simulated
+2025-12-11,Procrastination,74.76,simulated
+2025-12-12,Procrastination,66.6,simulated
+2025-12-13,Procrastination,72.31,simulated
+2025-12-14,Procrastination,68.61,simulated
+2025-12-15,Procrastination,63.03,simulated
+2025-12-16,Procrastination,65.19,simulated
+2025-12-17,Procrastination,64.55,simulated
+2025-12-18,Procrastination,66.03,simulated
+2025-12-19,Procrastination,67.8,simulated
+2025-12-20,Procrastination,71.66,simulated
+2025-12-21,Procrastination,61.41,simulated
+2025-12-22,Procrastination,63.85,simulated
+2025-12-23,Procrastination,62.25,simulated
+2025-12-24,Procrastination,60.78,simulated
+2025-12-25,Procrastination,64.53,simulated
+2025-12-26,Procrastination,63.95,simulated
+2025-12-27,Procrastination,58.22,simulated
+2025-12-28,Procrastination,63.47,simulated
+2025-12-29,Procrastination,59.58,simulated
+2025-12-30,Procrastination,63.05,simulated
+2025-12-31,Procrastination,66.68,simulated
+2025-01-01,Career uncertainty,28.72,simulated
+2025-01-02,Career uncertainty,28.15,simulated
+2025-01-03,Career uncertainty,26.35,simulated
+2025-01-04,Career uncertainty,28.5,simulated
+2025-01-05,Career uncertainty,30.38,simulated
+2025-01-06,Career uncertainty,30.51,simulated
+2025-01-07,Career uncertainty,29.28,simulated
+2025-01-08,Career uncertainty,30.71,simulated
+2025-01-09,Career uncertainty,26.63,simulated
+2025-01-10,Career uncertainty,28.91,simulated
+2025-01-11,Career uncertainty,33.8,simulated
+2025-01-12,Career uncertainty,34.79,simulated
+2025-01-13,Career uncertainty,33.15,simulated
+2025-01-14,Career uncertainty,37.93,simulated
+2025-01-15,Career uncertainty,35.66,simulated
+2025-01-16,Career uncertainty,34.08,simulated
+2025-01-17,Career uncertainty,31.78,simulated
+2025-01-18,Career uncertainty,40.42,simulated
+2025-01-19,Career uncertainty,39.08,simulated
+2025-01-20,Career uncertainty,42.83,simulated
+2025-01-21,Career uncertainty,44.6,simulated
+2025-01-22,Career uncertainty,34.9,simulated
+2025-01-23,Career uncertainty,35.57,simulated
+2025-01-24,Career uncertainty,31.48,simulated
+2025-01-25,Career uncertainty,43.45,simulated
+2025-01-26,Career uncertainty,43.29,simulated
+2025-01-27,Career uncertainty,42.21,simulated
+2025-01-28,Career uncertainty,38.82,simulated
+2025-01-29,Career uncertainty,42.79,simulated
+2025-01-30,Career uncertainty,44.15,simulated
+2025-01-31,Career uncertainty,46.45,simulated
+2025-02-01,Career uncertainty,45.4,simulated
+2025-02-02,Career uncertainty,47.02,simulated
+2025-02-03,Career uncertainty,45.08,simulated
+2025-02-04,Career uncertainty,49.38,simulated
+2025-02-05,Career uncertainty,48.08,simulated
+2025-02-06,Career uncertainty,42.94,simulated
+2025-02-07,Career uncertainty,50.95,simulated
+2025-02-08,Career uncertainty,50.7,simulated
+2025-02-09,Career uncertainty,48.62,simulated
+2025-02-10,Career uncertainty,48.23,simulated
+2025-02-11,Career uncertainty,52.49,simulated
+2025-02-12,Career uncertainty,42.7,simulated
+2025-02-13,Career uncertainty,51.37,simulated
+2025-02-14,Career uncertainty,46.22,simulated
+2025-02-15,Career uncertainty,50.91,simulated
+2025-02-16,Career uncertainty,47.92,simulated
+2025-02-17,Career uncertainty,43.72,simulated
+2025-02-18,Career uncertainty,45.82,simulated
+2025-02-19,Career uncertainty,50.2,simulated
+2025-02-20,Career uncertainty,46.3,simulated
+2025-02-21,Career uncertainty,44.83,simulated
+2025-02-22,Career uncertainty,44.54,simulated
+2025-02-23,Career uncertainty,48.06,simulated
+2025-02-24,Career uncertainty,51.06,simulated
+2025-02-25,Career uncertainty,39.05,simulated
+2025-02-26,Career uncertainty,53.5,simulated
+2025-02-27,Career uncertainty,45.33,simulated
+2025-02-28,Career uncertainty,46.06,simulated
+2025-03-01,Career uncertainty,42.59,simulated
+2025-03-02,Career uncertainty,43.46,simulated
+2025-03-03,Career uncertainty,43.61,simulated
+2025-03-04,Career uncertainty,39.44,simulated
+2025-03-05,Career uncertainty,39.73,simulated
+2025-03-06,Career uncertainty,45.25,simulated
+2025-03-07,Career uncertainty,36.59,simulated
+2025-03-08,Career uncertainty,42.13,simulated
+2025-03-09,Career uncertainty,39.26,simulated
+2025-03-10,Career uncertainty,37.06,simulated
+2025-03-11,Career uncertainty,45.45,simulated
+2025-03-12,Career uncertainty,36.27,simulated
+2025-03-13,Career uncertainty,35.36,simulated
+2025-03-14,Career uncertainty,37.83,simulated
+2025-03-15,Career uncertainty,35.75,simulated
+2025-03-16,Career uncertainty,37.76,simulated
+2025-03-17,Career uncertainty,37.92,simulated
+2025-03-18,Career uncertainty,37.89,simulated
+2025-03-19,Career uncertainty,36.59,simulated
+2025-03-20,Career uncertainty,34.65,simulated
+2025-03-21,Career uncertainty,38.53,simulated
+2025-03-22,Career uncertainty,36.13,simulated
+2025-03-23,Career uncertainty,34.88,simulated
+2025-03-24,Career uncertainty,40.75,simulated
+2025-03-25,Career uncertainty,35.93,simulated
+2025-03-26,Career uncertainty,39.58,simulated
+2025-03-27,Career uncertainty,40.05,simulated
+2025-03-28,Career uncertainty,40.32,simulated
+2025-03-29,Career uncertainty,38.67,simulated
+2025-03-30,Career uncertainty,36.77,simulated
+2025-03-31,Career uncertainty,36.79,simulated
+2025-04-01,Career uncertainty,36.5,simulated
+2025-04-02,Career uncertainty,31.01,simulated
+2025-04-03,Career uncertainty,40.0,simulated
+2025-04-04,Career uncertainty,38.93,simulated
+2025-04-05,Career uncertainty,41.07,simulated
+2025-04-06,Career uncertainty,38.67,simulated
+2025-04-07,Career uncertainty,41.47,simulated
+2025-04-08,Career uncertainty,35.83,simulated
+2025-04-09,Career uncertainty,36.97,simulated
+2025-04-10,Career uncertainty,33.59,simulated
+2025-04-11,Career uncertainty,41.18,simulated
+2025-04-12,Career uncertainty,39.85,simulated
+2025-04-13,Career uncertainty,40.06,simulated
+2025-04-14,Career uncertainty,44.4,simulated
+2025-04-15,Career uncertainty,42.76,simulated
+2025-04-16,Career uncertainty,40.38,simulated
+2025-04-17,Career uncertainty,52.97,simulated
+2025-04-18,Career uncertainty,45.89,simulated
+2025-04-19,Career uncertainty,43.42,simulated
+2025-04-20,Career uncertainty,45.33,simulated
+2025-04-21,Career uncertainty,47.48,simulated
+2025-04-22,Career uncertainty,48.14,simulated
+2025-04-23,Career uncertainty,53.23,simulated
+2025-04-24,Career uncertainty,49.73,simulated
+2025-04-25,Career uncertainty,56.16,simulated
+2025-04-26,Career uncertainty,49.92,simulated
+2025-04-27,Career uncertainty,53.1,simulated
+2025-04-28,Career uncertainty,55.46,simulated
+2025-04-29,Career uncertainty,56.54,simulated
+2025-04-30,Career uncertainty,57.43,simulated
+2025-05-01,Career uncertainty,53.18,simulated
+2025-05-02,Career uncertainty,54.46,simulated
+2025-05-03,Career uncertainty,47.49,simulated
+2025-05-04,Career uncertainty,54.76,simulated
+2025-05-05,Career uncertainty,59.01,simulated
+2025-05-06,Career uncertainty,58.78,simulated
+2025-05-07,Career uncertainty,56.14,simulated
+2025-05-08,Career uncertainty,61.78,simulated
+2025-05-09,Career uncertainty,55.77,simulated
+2025-05-10,Career uncertainty,54.97,simulated
+2025-05-11,Career uncertainty,55.88,simulated
+2025-05-12,Career uncertainty,54.04,simulated
+2025-05-13,Career uncertainty,59.36,simulated
+2025-05-14,Career uncertainty,58.41,simulated
+2025-05-15,Career uncertainty,59.38,simulated
+2025-05-16,Career uncertainty,56.28,simulated
+2025-05-17,Career uncertainty,57.28,simulated
+2025-05-18,Career uncertainty,50.82,simulated
+2025-05-19,Career uncertainty,58.34,simulated
+2025-05-20,Career uncertainty,57.34,simulated
+2025-05-21,Career uncertainty,53.53,simulated
+2025-05-22,Career uncertainty,56.28,simulated
+2025-05-23,Career uncertainty,55.55,simulated
+2025-05-24,Career uncertainty,61.33,simulated
+2025-05-25,Career uncertainty,52.53,simulated
+2025-05-26,Career uncertainty,56.36,simulated
+2025-05-27,Career uncertainty,51.73,simulated
+2025-05-28,Career uncertainty,52.94,simulated
+2025-05-29,Career uncertainty,55.05,simulated
+2025-05-30,Career uncertainty,53.16,simulated
+2025-05-31,Career uncertainty,53.35,simulated
+2025-06-01,Career uncertainty,53.93,simulated
+2025-06-02,Career uncertainty,51.01,simulated
+2025-06-03,Career uncertainty,54.69,simulated
+2025-06-04,Career uncertainty,50.68,simulated
+2025-06-05,Career uncertainty,50.85,simulated
+2025-06-06,Career uncertainty,51.79,simulated
+2025-06-07,Career uncertainty,50.95,simulated
+2025-06-08,Career uncertainty,51.78,simulated
+2025-06-09,Career uncertainty,50.38,simulated
+2025-06-10,Career uncertainty,50.44,simulated
+2025-06-11,Career uncertainty,47.68,simulated
+2025-06-12,Career uncertainty,45.08,simulated
+2025-06-13,Career uncertainty,43.67,simulated
+2025-06-14,Career uncertainty,42.63,simulated
+2025-06-15,Career uncertainty,52.64,simulated
+2025-06-16,Career uncertainty,40.45,simulated
+2025-06-17,Career uncertainty,50.44,simulated
+2025-06-18,Career uncertainty,44.2,simulated
+2025-06-19,Career uncertainty,50.05,simulated
+2025-06-20,Career uncertainty,39.76,simulated
+2025-06-21,Career uncertainty,45.56,simulated
+2025-06-22,Career uncertainty,50.57,simulated
+2025-06-23,Career uncertainty,48.33,simulated
+2025-06-24,Career uncertainty,45.2,simulated
+2025-06-25,Career uncertainty,40.44,simulated
+2025-06-26,Career uncertainty,42.39,simulated
+2025-06-27,Career uncertainty,50.66,simulated
+2025-06-28,Career uncertainty,45.62,simulated
+2025-06-29,Career uncertainty,46.66,simulated
+2025-06-30,Career uncertainty,47.98,simulated
+2025-07-01,Career uncertainty,43.51,simulated
+2025-07-02,Career uncertainty,48.96,simulated
+2025-07-03,Career uncertainty,46.84,simulated
+2025-07-04,Career uncertainty,49.37,simulated
+2025-07-05,Career uncertainty,47.18,simulated
+2025-07-06,Career uncertainty,44.66,simulated
+2025-07-07,Career uncertainty,48.58,simulated
+2025-07-08,Career uncertainty,52.3,simulated
+2025-07-09,Career uncertainty,52.1,simulated
+2025-07-10,Career uncertainty,51.57,simulated
+2025-07-11,Career uncertainty,54.76,simulated
+2025-07-12,Career uncertainty,52.06,simulated
+2025-07-13,Career uncertainty,53.46,simulated
+2025-07-14,Career uncertainty,52.49,simulated
+2025-07-15,Career uncertainty,57.45,simulated
+2025-07-16,Career uncertainty,56.11,simulated
+2025-07-17,Career uncertainty,54.23,simulated
+2025-07-18,Career uncertainty,52.1,simulated
+2025-07-19,Career uncertainty,60.55,simulated
+2025-07-20,Career uncertainty,55.67,simulated
+2025-07-21,Career uncertainty,58.78,simulated
+2025-07-22,Career uncertainty,66.28,simulated
+2025-07-23,Career uncertainty,62.27,simulated
+2025-07-24,Career uncertainty,65.33,simulated
+2025-07-25,Career uncertainty,59.5,simulated
+2025-07-26,Career uncertainty,64.93,simulated
+2025-07-27,Career uncertainty,62.38,simulated
+2025-07-28,Career uncertainty,63.96,simulated
+2025-07-29,Career uncertainty,69.46,simulated
+2025-07-30,Career uncertainty,63.07,simulated
+2025-07-31,Career uncertainty,64.44,simulated
+2025-08-01,Career uncertainty,62.12,simulated
+2025-08-02,Career uncertainty,67.91,simulated
+2025-08-03,Career uncertainty,63.95,simulated
+2025-08-04,Career uncertainty,69.05,simulated
+2025-08-05,Career uncertainty,61.35,simulated
+2025-08-06,Career uncertainty,68.22,simulated
+2025-08-07,Career uncertainty,64.89,simulated
+2025-08-08,Career uncertainty,69.21,simulated
+2025-08-09,Career uncertainty,67.14,simulated
+2025-08-10,Career uncertainty,65.7,simulated
+2025-08-11,Career uncertainty,66.24,simulated
+2025-08-12,Career uncertainty,64.89,simulated
+2025-08-13,Career uncertainty,69.96,simulated
+2025-08-14,Career uncertainty,64.28,simulated
+2025-08-15,Career uncertainty,66.55,simulated
+2025-08-16,Career uncertainty,68.29,simulated
+2025-08-17,Career uncertainty,71.95,simulated
+2025-08-18,Career uncertainty,66.91,simulated
+2025-08-19,Career uncertainty,66.01,simulated
+2025-08-20,Career uncertainty,67.32,simulated
+2025-08-21,Career uncertainty,60.01,simulated
+2025-08-22,Career uncertainty,62.34,simulated
+2025-08-23,Career uncertainty,64.49,simulated
+2025-08-24,Career uncertainty,63.13,simulated
+2025-08-25,Career uncertainty,60.1,simulated
+2025-08-26,Career uncertainty,67.09,simulated
+2025-08-27,Career uncertainty,64.89,simulated
+2025-08-28,Career uncertainty,64.12,simulated
+2025-08-29,Career uncertainty,61.19,simulated
+2025-08-30,Career uncertainty,63.07,simulated
+2025-08-31,Career uncertainty,63.93,simulated
+2025-09-01,Career uncertainty,61.15,simulated
+2025-09-02,Career uncertainty,62.83,simulated
+2025-09-03,Career uncertainty,58.66,simulated
+2025-09-04,Career uncertainty,60.9,simulated
+2025-09-05,Career uncertainty,63.6,simulated
+2025-09-06,Career uncertainty,63.44,simulated
+2025-09-07,Career uncertainty,63.31,simulated
+2025-09-08,Career uncertainty,59.79,simulated
+2025-09-09,Career uncertainty,58.65,simulated
+2025-09-10,Career uncertainty,56.84,simulated
+2025-09-11,Career uncertainty,52.43,simulated
+2025-09-12,Career uncertainty,53.5,simulated
+2025-09-13,Career uncertainty,56.74,simulated
+2025-09-14,Career uncertainty,56.66,simulated
+2025-09-15,Career uncertainty,61.0,simulated
+2025-09-16,Career uncertainty,60.5,simulated
+2025-09-17,Career uncertainty,54.34,simulated
+2025-09-18,Career uncertainty,58.72,simulated
+2025-09-19,Career uncertainty,54.74,simulated
+2025-09-20,Career uncertainty,58.16,simulated
+2025-09-21,Career uncertainty,58.51,simulated
+2025-09-22,Career uncertainty,59.84,simulated
+2025-09-23,Career uncertainty,54.69,simulated
+2025-09-24,Career uncertainty,59.3,simulated
+2025-09-25,Career uncertainty,50.78,simulated
+2025-09-26,Career uncertainty,60.46,simulated
+2025-09-27,Career uncertainty,56.7,simulated
+2025-09-28,Career uncertainty,57.02,simulated
+2025-09-29,Career uncertainty,51.2,simulated
+2025-09-30,Career uncertainty,56.47,simulated
+2025-10-01,Career uncertainty,62.06,simulated
+2025-10-02,Career uncertainty,57.11,simulated
+2025-10-03,Career uncertainty,60.96,simulated
+2025-10-04,Career uncertainty,59.38,simulated
+2025-10-05,Career uncertainty,62.95,simulated
+2025-10-06,Career uncertainty,60.85,simulated
+2025-10-07,Career uncertainty,58.02,simulated
+2025-10-08,Career uncertainty,61.55,simulated
+2025-10-09,Career uncertainty,66.77,simulated
+2025-10-10,Career uncertainty,64.07,simulated
+2025-10-11,Career uncertainty,62.85,simulated
+2025-10-12,Career uncertainty,70.6,simulated
+2025-10-13,Career uncertainty,67.96,simulated
+2025-10-14,Career uncertainty,67.59,simulated
+2025-10-15,Career uncertainty,66.75,simulated
+2025-10-16,Career uncertainty,68.66,simulated
+2025-10-17,Career uncertainty,69.42,simulated
+2025-10-18,Career uncertainty,61.25,simulated
+2025-10-19,Career uncertainty,69.65,simulated
+2025-10-20,Career uncertainty,68.64,simulated
+2025-10-21,Career uncertainty,68.27,simulated
+2025-10-22,Career uncertainty,69.81,simulated
+2025-10-23,Career uncertainty,66.35,simulated
+2025-10-24,Career uncertainty,66.2,simulated
+2025-10-25,Career uncertainty,75.94,simulated
+2025-10-26,Career uncertainty,74.14,simulated
+2025-10-27,Career uncertainty,66.05,simulated
+2025-10-28,Career uncertainty,72.07,simulated
+2025-10-29,Career uncertainty,76.92,simulated
+2025-10-30,Career uncertainty,73.89,simulated
+2025-10-31,Career uncertainty,78.88,simulated
+2025-11-01,Career uncertainty,78.68,simulated
+2025-11-02,Career uncertainty,71.82,simulated
+2025-11-03,Career uncertainty,75.77,simulated
+2025-11-04,Career uncertainty,75.13,simulated
+2025-11-05,Career uncertainty,72.55,simulated
+2025-11-06,Career uncertainty,72.56,simulated
+2025-11-07,Career uncertainty,74.67,simulated
+2025-11-08,Career uncertainty,75.29,simulated
+2025-11-09,Career uncertainty,78.15,simulated
+2025-11-10,Career uncertainty,80.48,simulated
+2025-11-11,Career uncertainty,78.89,simulated
+2025-11-12,Career uncertainty,79.57,simulated
+2025-11-13,Career uncertainty,76.45,simulated
+2025-11-14,Career uncertainty,78.96,simulated
+2025-11-15,Career uncertainty,76.57,simulated
+2025-11-16,Career uncertainty,75.51,simulated
+2025-11-17,Career uncertainty,82.32,simulated
+2025-11-18,Career uncertainty,69.4,simulated
+2025-11-19,Career uncertainty,70.51,simulated
+2025-11-20,Career uncertainty,76.98,simulated
+2025-11-21,Career uncertainty,74.72,simulated
+2025-11-22,Career uncertainty,70.86,simulated
+2025-11-23,Career uncertainty,71.64,simulated
+2025-11-24,Career uncertainty,71.64,simulated
+2025-11-25,Career uncertainty,76.69,simulated
+2025-11-26,Career uncertainty,77.24,simulated
+2025-11-27,Career uncertainty,78.09,simulated
+2025-11-28,Career uncertainty,67.97,simulated
+2025-11-29,Career uncertainty,68.19,simulated
+2025-11-30,Career uncertainty,67.54,simulated
+2025-12-01,Career uncertainty,75.26,simulated
+2025-12-02,Career uncertainty,72.2,simulated
+2025-12-03,Career uncertainty,70.75,simulated
+2025-12-04,Career uncertainty,70.76,simulated
+2025-12-05,Career uncertainty,69.47,simulated
+2025-12-06,Career uncertainty,65.87,simulated
+2025-12-07,Career uncertainty,70.37,simulated
+2025-12-08,Career uncertainty,67.89,simulated
+2025-12-09,Career uncertainty,64.49,simulated
+2025-12-10,Career uncertainty,69.48,simulated
+2025-12-11,Career uncertainty,66.16,simulated
+2025-12-12,Career uncertainty,67.83,simulated
+2025-12-13,Career uncertainty,66.51,simulated
+2025-12-14,Career uncertainty,69.33,simulated
+2025-12-15,Career uncertainty,67.12,simulated
+2025-12-16,Career uncertainty,63.64,simulated
+2025-12-17,Career uncertainty,67.13,simulated
+2025-12-18,Career uncertainty,67.13,simulated
+2025-12-19,Career uncertainty,67.55,simulated
+2025-12-20,Career uncertainty,69.1,simulated
+2025-12-21,Career uncertainty,64.16,simulated
+2025-12-22,Career uncertainty,68.07,simulated
+2025-12-23,Career uncertainty,60.99,simulated
+2025-12-24,Career uncertainty,65.93,simulated
+2025-12-25,Career uncertainty,65.64,simulated
+2025-12-26,Career uncertainty,71.02,simulated
+2025-12-27,Career uncertainty,66.46,simulated
+2025-12-28,Career uncertainty,69.04,simulated
+2025-12-29,Career uncertainty,62.25,simulated
+2025-12-30,Career uncertainty,66.84,simulated
+2025-12-31,Career uncertainty,65.75,simulated
+2025-01-01,Friendship,42.19,simulated
+2025-01-02,Friendship,33.42,simulated
+2025-01-03,Friendship,36.31,simulated
+2025-01-04,Friendship,37.14,simulated
+2025-01-05,Friendship,32.67,simulated
+2025-01-06,Friendship,36.54,simulated
+2025-01-07,Friendship,40.0,simulated
+2025-01-08,Friendship,39.72,simulated
+2025-01-09,Friendship,33.22,simulated
+2025-01-10,Friendship,39.07,simulated
+2025-01-11,Friendship,44.47,simulated
+2025-01-12,Friendship,43.79,simulated
+2025-01-13,Friendship,46.28,simulated
+2025-01-14,Friendship,40.25,simulated
+2025-01-15,Friendship,47.61,simulated
+2025-01-16,Friendship,44.17,simulated
+2025-01-17,Friendship,49.59,simulated
+2025-01-18,Friendship,45.3,simulated
+2025-01-19,Friendship,39.6,simulated
+2025-01-20,Friendship,48.7,simulated
+2025-01-21,Friendship,45.21,simulated
+2025-01-22,Friendship,45.75,simulated
+2025-01-23,Friendship,42.84,simulated
+2025-01-24,Friendship,52.34,simulated
+2025-01-25,Friendship,46.14,simulated
+2025-01-26,Friendship,52.63,simulated
+2025-01-27,Friendship,46.77,simulated
+2025-01-28,Friendship,45.4,simulated
+2025-01-29,Friendship,52.22,simulated
+2025-01-30,Friendship,48.09,simulated
+2025-01-31,Friendship,48.12,simulated
+2025-02-01,Friendship,44.43,simulated
+2025-02-02,Friendship,46.83,simulated
+2025-02-03,Friendship,49.38,simulated
+2025-02-04,Friendship,44.06,simulated
+2025-02-05,Friendship,46.16,simulated
+2025-02-06,Friendship,46.31,simulated
+2025-02-07,Friendship,47.53,simulated
+2025-02-08,Friendship,51.5,simulated
+2025-02-09,Friendship,45.87,simulated
+2025-02-10,Friendship,44.38,simulated
+2025-02-11,Friendship,54.34,simulated
+2025-02-12,Friendship,44.44,simulated
+2025-02-13,Friendship,44.78,simulated
+2025-02-14,Friendship,43.88,simulated
+2025-02-15,Friendship,43.72,simulated
+2025-02-16,Friendship,44.36,simulated
+2025-02-17,Friendship,46.45,simulated
+2025-02-18,Friendship,44.47,simulated
+2025-02-19,Friendship,46.04,simulated
+2025-02-20,Friendship,45.51,simulated
+2025-02-21,Friendship,42.56,simulated
+2025-02-22,Friendship,42.63,simulated
+2025-02-23,Friendship,44.41,simulated
+2025-02-24,Friendship,37.33,simulated
+2025-02-25,Friendship,47.76,simulated
+2025-02-26,Friendship,38.34,simulated
+2025-02-27,Friendship,38.46,simulated
+2025-02-28,Friendship,35.53,simulated
+2025-03-01,Friendship,35.3,simulated
+2025-03-02,Friendship,41.47,simulated
+2025-03-03,Friendship,45.08,simulated
+2025-03-04,Friendship,36.33,simulated
+2025-03-05,Friendship,38.86,simulated
+2025-03-06,Friendship,38.3,simulated
+2025-03-07,Friendship,40.49,simulated
+2025-03-08,Friendship,44.04,simulated
+2025-03-09,Friendship,41.87,simulated
+2025-03-10,Friendship,36.55,simulated
+2025-03-11,Friendship,38.86,simulated
+2025-03-12,Friendship,39.19,simulated
+2025-03-13,Friendship,37.32,simulated
+2025-03-14,Friendship,34.21,simulated
+2025-03-15,Friendship,35.26,simulated
+2025-03-16,Friendship,41.29,simulated
+2025-03-17,Friendship,41.83,simulated
+2025-03-18,Friendship,37.73,simulated
+2025-03-19,Friendship,39.44,simulated
+2025-03-20,Friendship,42.59,simulated
+2025-03-21,Friendship,34.27,simulated
+2025-03-22,Friendship,38.45,simulated
+2025-03-23,Friendship,46.29,simulated
+2025-03-24,Friendship,41.61,simulated
+2025-03-25,Friendship,37.83,simulated
+2025-03-26,Friendship,42.1,simulated
+2025-03-27,Friendship,45.37,simulated
+2025-03-28,Friendship,35.24,simulated
+2025-03-29,Friendship,44.01,simulated
+2025-03-30,Friendship,42.98,simulated
+2025-03-31,Friendship,39.81,simulated
+2025-04-01,Friendship,45.63,simulated
+2025-04-02,Friendship,45.63,simulated
+2025-04-03,Friendship,46.64,simulated
+2025-04-04,Friendship,46.34,simulated
+2025-04-05,Friendship,45.0,simulated
+2025-04-06,Friendship,44.37,simulated
+2025-04-07,Friendship,47.34,simulated
+2025-04-08,Friendship,52.66,simulated
+2025-04-09,Friendship,51.44,simulated
+2025-04-10,Friendship,51.18,simulated
+2025-04-11,Friendship,48.91,simulated
+2025-04-12,Friendship,51.52,simulated
+2025-04-13,Friendship,55.46,simulated
+2025-04-14,Friendship,55.35,simulated
+2025-04-15,Friendship,52.96,simulated
+2025-04-16,Friendship,47.09,simulated
+2025-04-17,Friendship,53.41,simulated
+2025-04-18,Friendship,54.46,simulated
+2025-04-19,Friendship,53.64,simulated
+2025-04-20,Friendship,55.53,simulated
+2025-04-21,Friendship,59.61,simulated
+2025-04-22,Friendship,57.39,simulated
+2025-04-23,Friendship,60.78,simulated
+2025-04-24,Friendship,53.56,simulated
+2025-04-25,Friendship,57.41,simulated
+2025-04-26,Friendship,52.71,simulated
+2025-04-27,Friendship,57.4,simulated
+2025-04-28,Friendship,55.67,simulated
+2025-04-29,Friendship,62.73,simulated
+2025-04-30,Friendship,60.16,simulated
+2025-05-01,Friendship,61.97,simulated
+2025-05-02,Friendship,57.61,simulated
+2025-05-03,Friendship,55.77,simulated
+2025-05-04,Friendship,55.56,simulated
+2025-05-05,Friendship,59.37,simulated
+2025-05-06,Friendship,63.83,simulated
+2025-05-07,Friendship,59.43,simulated
+2025-05-08,Friendship,56.83,simulated
+2025-05-09,Friendship,57.12,simulated
+2025-05-10,Friendship,57.29,simulated
+2025-05-11,Friendship,63.15,simulated
+2025-05-12,Friendship,60.42,simulated
+2025-05-13,Friendship,57.14,simulated
+2025-05-14,Friendship,56.31,simulated
+2025-05-15,Friendship,56.48,simulated
+2025-05-16,Friendship,56.65,simulated
+2025-05-17,Friendship,53.5,simulated
+2025-05-18,Friendship,51.78,simulated
+2025-05-19,Friendship,56.97,simulated
+2025-05-20,Friendship,53.5,simulated
+2025-05-21,Friendship,55.84,simulated
+2025-05-22,Friendship,57.49,simulated
+2025-05-23,Friendship,53.69,simulated
+2025-05-24,Friendship,52.77,simulated
+2025-05-25,Friendship,60.89,simulated
+2025-05-26,Friendship,51.51,simulated
+2025-05-27,Friendship,47.23,simulated
+2025-05-28,Friendship,49.29,simulated
+2025-05-29,Friendship,54.44,simulated
+2025-05-30,Friendship,45.58,simulated
+2025-05-31,Friendship,46.91,simulated
+2025-06-01,Friendship,52.21,simulated
+2025-06-02,Friendship,47.84,simulated
+2025-06-03,Friendship,48.11,simulated
+2025-06-04,Friendship,51.48,simulated
+2025-06-05,Friendship,45.96,simulated
+2025-06-06,Friendship,43.6,simulated
+2025-06-07,Friendship,43.76,simulated
+2025-06-08,Friendship,49.63,simulated
+2025-06-09,Friendship,48.67,simulated
+2025-06-10,Friendship,45.85,simulated
+2025-06-11,Friendship,44.53,simulated
+2025-06-12,Friendship,47.31,simulated
+2025-06-13,Friendship,51.62,simulated
+2025-06-14,Friendship,45.96,simulated
+2025-06-15,Friendship,46.71,simulated
+2025-06-16,Friendship,45.4,simulated
+2025-06-17,Friendship,48.17,simulated
+2025-06-18,Friendship,50.63,simulated
+2025-06-19,Friendship,56.34,simulated
+2025-06-20,Friendship,51.06,simulated
+2025-06-21,Friendship,50.69,simulated
+2025-06-22,Friendship,53.92,simulated
+2025-06-23,Friendship,53.92,simulated
+2025-06-24,Friendship,50.63,simulated
+2025-06-25,Friendship,59.83,simulated
+2025-06-26,Friendship,53.43,simulated
+2025-06-27,Friendship,54.81,simulated
+2025-06-28,Friendship,56.38,simulated
+2025-06-29,Friendship,56.39,simulated
+2025-06-30,Friendship,60.58,simulated
+2025-07-01,Friendship,54.89,simulated
+2025-07-02,Friendship,59.68,simulated
+2025-07-03,Friendship,58.5,simulated
+2025-07-04,Friendship,61.63,simulated
+2025-07-05,Friendship,58.71,simulated
+2025-07-06,Friendship,58.98,simulated
+2025-07-07,Friendship,62.89,simulated
+2025-07-08,Friendship,62.43,simulated
+2025-07-09,Friendship,59.55,simulated
+2025-07-10,Friendship,66.68,simulated
+2025-07-11,Friendship,65.46,simulated
+2025-07-12,Friendship,63.65,simulated
+2025-07-13,Friendship,63.05,simulated
+2025-07-14,Friendship,66.1,simulated
+2025-07-15,Friendship,67.53,simulated
+2025-07-16,Friendship,61.27,simulated
+2025-07-17,Friendship,67.66,simulated
+2025-07-18,Friendship,68.94,simulated
+2025-07-19,Friendship,60.34,simulated
+2025-07-20,Friendship,68.37,simulated
+2025-07-21,Friendship,70.21,simulated
+2025-07-22,Friendship,70.18,simulated
+2025-07-23,Friendship,71.12,simulated
+2025-07-24,Friendship,67.96,simulated
+2025-07-25,Friendship,66.02,simulated
+2025-07-26,Friendship,63.9,simulated
+2025-07-27,Friendship,72.7,simulated
+2025-07-28,Friendship,71.61,simulated
+2025-07-29,Friendship,73.05,simulated
+2025-07-30,Friendship,67.37,simulated
+2025-07-31,Friendship,71.93,simulated
+2025-08-01,Friendship,64.94,simulated
+2025-08-02,Friendship,66.73,simulated
+2025-08-03,Friendship,69.57,simulated
+2025-08-04,Friendship,71.01,simulated
+2025-08-05,Friendship,73.85,simulated
+2025-08-06,Friendship,67.85,simulated
+2025-08-07,Friendship,65.71,simulated
+2025-08-08,Friendship,65.26,simulated
+2025-08-09,Friendship,65.62,simulated
+2025-08-10,Friendship,74.01,simulated
+2025-08-11,Friendship,69.25,simulated
+2025-08-12,Friendship,69.93,simulated
+2025-08-13,Friendship,65.48,simulated
+2025-08-14,Friendship,65.78,simulated
+2025-08-15,Friendship,67.46,simulated
+2025-08-16,Friendship,63.41,simulated
+2025-08-17,Friendship,63.62,simulated
+2025-08-18,Friendship,62.03,simulated
+2025-08-19,Friendship,62.27,simulated
+2025-08-20,Friendship,63.32,simulated
+2025-08-21,Friendship,60.28,simulated
+2025-08-22,Friendship,63.18,simulated
+2025-08-23,Friendship,62.76,simulated
+2025-08-24,Friendship,60.97,simulated
+2025-08-25,Friendship,58.64,simulated
+2025-08-26,Friendship,61.07,simulated
+2025-08-27,Friendship,58.89,simulated
+2025-08-28,Friendship,60.22,simulated
+2025-08-29,Friendship,63.08,simulated
+2025-08-30,Friendship,55.76,simulated
+2025-08-31,Friendship,65.79,simulated
+2025-09-01,Friendship,58.84,simulated
+2025-09-02,Friendship,60.12,simulated
+2025-09-03,Friendship,56.48,simulated
+2025-09-04,Friendship,62.05,simulated
+2025-09-05,Friendship,58.17,simulated
+2025-09-06,Friendship,57.33,simulated
+2025-09-07,Friendship,56.78,simulated
+2025-09-08,Friendship,57.74,simulated
+2025-09-09,Friendship,59.88,simulated
+2025-09-10,Friendship,59.26,simulated
+2025-09-11,Friendship,58.78,simulated
+2025-09-12,Friendship,56.95,simulated
+2025-09-13,Friendship,57.01,simulated
+2025-09-14,Friendship,58.21,simulated
+2025-09-15,Friendship,61.28,simulated
+2025-09-16,Friendship,62.23,simulated
+2025-09-17,Friendship,63.01,simulated
+2025-09-18,Friendship,61.03,simulated
+2025-09-19,Friendship,62.63,simulated
+2025-09-20,Friendship,61.44,simulated
+2025-09-21,Friendship,57.23,simulated
+2025-09-22,Friendship,62.34,simulated
+2025-09-23,Friendship,62.42,simulated
+2025-09-24,Friendship,61.0,simulated
+2025-09-25,Friendship,63.02,simulated
+2025-09-26,Friendship,65.75,simulated
+2025-09-27,Friendship,62.58,simulated
+2025-09-28,Friendship,64.49,simulated
+2025-09-29,Friendship,71.93,simulated
+2025-09-30,Friendship,63.14,simulated
+2025-10-01,Friendship,68.08,simulated
+2025-10-02,Friendship,65.8,simulated
+2025-10-03,Friendship,67.72,simulated
+2025-10-04,Friendship,70.06,simulated
+2025-10-05,Friendship,68.36,simulated
+2025-10-06,Friendship,73.7,simulated
+2025-10-07,Friendship,76.68,simulated
+2025-10-08,Friendship,75.79,simulated
+2025-10-09,Friendship,76.96,simulated
+2025-10-10,Friendship,70.35,simulated
+2025-10-11,Friendship,74.34,simulated
+2025-10-12,Friendship,77.03,simulated
+2025-10-13,Friendship,78.78,simulated
+2025-10-14,Friendship,81.93,simulated
+2025-10-15,Friendship,80.36,simulated
+2025-10-16,Friendship,80.29,simulated
+2025-10-17,Friendship,85.92,simulated
+2025-10-18,Friendship,78.69,simulated
+2025-10-19,Friendship,77.88,simulated
+2025-10-20,Friendship,79.59,simulated
+2025-10-21,Friendship,76.58,simulated
+2025-10-22,Friendship,79.77,simulated
+2025-10-23,Friendship,74.58,simulated
+2025-10-24,Friendship,78.33,simulated
+2025-10-25,Friendship,79.7,simulated
+2025-10-26,Friendship,82.97,simulated
+2025-10-27,Friendship,83.5,simulated
+2025-10-28,Friendship,77.28,simulated
+2025-10-29,Friendship,86.36,simulated
+2025-10-30,Friendship,80.51,simulated
+2025-10-31,Friendship,80.68,simulated
+2025-11-01,Friendship,74.96,simulated
+2025-11-02,Friendship,77.78,simulated
+2025-11-03,Friendship,82.58,simulated
+2025-11-04,Friendship,79.7,simulated
+2025-11-05,Friendship,79.25,simulated
+2025-11-06,Friendship,79.31,simulated
+2025-11-07,Friendship,73.98,simulated
+2025-11-08,Friendship,77.67,simulated
+2025-11-09,Friendship,81.82,simulated
+2025-11-10,Friendship,80.48,simulated
+2025-11-11,Friendship,76.44,simulated
+2025-11-12,Friendship,81.1,simulated
+2025-11-13,Friendship,72.2,simulated
+2025-11-14,Friendship,72.64,simulated
+2025-11-15,Friendship,80.7,simulated
+2025-11-16,Friendship,76.41,simulated
+2025-11-17,Friendship,73.37,simulated
+2025-11-18,Friendship,73.63,simulated
+2025-11-19,Friendship,70.94,simulated
+2025-11-20,Friendship,73.77,simulated
+2025-11-21,Friendship,73.12,simulated
+2025-11-22,Friendship,72.18,simulated
+2025-11-23,Friendship,68.26,simulated
+2025-11-24,Friendship,72.17,simulated
+2025-11-25,Friendship,69.44,simulated
+2025-11-26,Friendship,67.75,simulated
+2025-11-27,Friendship,74.21,simulated
+2025-11-28,Friendship,76.64,simulated
+2025-11-29,Friendship,75.72,simulated
+2025-11-30,Friendship,71.63,simulated
+2025-12-01,Friendship,68.7,simulated
+2025-12-02,Friendship,69.14,simulated
+2025-12-03,Friendship,70.46,simulated
+2025-12-04,Friendship,67.91,simulated
+2025-12-05,Friendship,73.09,simulated
+2025-12-06,Friendship,63.02,simulated
+2025-12-07,Friendship,68.28,simulated
+2025-12-08,Friendship,71.65,simulated
+2025-12-09,Friendship,66.82,simulated
+2025-12-10,Friendship,68.79,simulated
+2025-12-11,Friendship,71.49,simulated
+2025-12-12,Friendship,74.49,simulated
+2025-12-13,Friendship,66.33,simulated
+2025-12-14,Friendship,66.41,simulated
+2025-12-15,Friendship,68.02,simulated
+2025-12-16,Friendship,66.63,simulated
+2025-12-17,Friendship,67.25,simulated
+2025-12-18,Friendship,69.18,simulated
+2025-12-19,Friendship,76.27,simulated
+2025-12-20,Friendship,72.14,simulated
+2025-12-21,Friendship,73.7,simulated
+2025-12-22,Friendship,71.3,simulated
+2025-12-23,Friendship,76.64,simulated
+2025-12-24,Friendship,80.97,simulated
+2025-12-25,Friendship,73.3,simulated
+2025-12-26,Friendship,81.77,simulated
+2025-12-27,Friendship,78.34,simulated
+2025-12-28,Friendship,77.95,simulated
+2025-12-29,Friendship,79.77,simulated
+2025-12-30,Friendship,80.42,simulated
+2025-12-31,Friendship,85.49,simulated
+2025-01-01,College life,45.82,simulated
+2025-01-02,College life,46.41,simulated
+2025-01-03,College life,44.03,simulated
+2025-01-04,College life,48.29,simulated
+2025-01-05,College life,43.35,simulated
+2025-01-06,College life,46.96,simulated
+2025-01-07,College life,55.66,simulated
+2025-01-08,College life,39.84,simulated
+2025-01-09,College life,48.36,simulated
+2025-01-10,College life,48.75,simulated
+2025-01-11,College life,47.48,simulated
+2025-01-12,College life,47.74,simulated
+2025-01-13,College life,48.79,simulated
+2025-01-14,College life,47.87,simulated
+2025-01-15,College life,49.37,simulated
+2025-01-16,College life,47.28,simulated
+2025-01-17,College life,54.81,simulated
+2025-01-18,College life,47.95,simulated
+2025-01-19,College life,50.34,simulated
+2025-01-20,College life,46.51,simulated
+2025-01-21,College life,51.17,simulated
+2025-01-22,College life,50.39,simulated
+2025-01-23,College life,49.24,simulated
+2025-01-24,College life,44.66,simulated
+2025-01-25,College life,45.22,simulated
+2025-01-26,College life,52.24,simulated
+2025-01-27,College life,44.57,simulated
+2025-01-28,College life,48.44,simulated
+2025-01-29,College life,43.32,simulated
+2025-01-30,College life,48.8,simulated
+2025-01-31,College life,43.32,simulated
+2025-02-01,College life,42.08,simulated
+2025-02-02,College life,42.41,simulated
+2025-02-03,College life,42.46,simulated
+2025-02-04,College life,44.91,simulated
+2025-02-05,College life,43.47,simulated
+2025-02-06,College life,39.54,simulated
+2025-02-07,College life,42.32,simulated
+2025-02-08,College life,38.55,simulated
+2025-02-09,College life,43.5,simulated
+2025-02-10,College life,43.64,simulated
+2025-02-11,College life,40.7,simulated
+2025-02-12,College life,41.22,simulated
+2025-02-13,College life,45.31,simulated
+2025-02-14,College life,39.25,simulated
+2025-02-15,College life,36.58,simulated
+2025-02-16,College life,40.87,simulated
+2025-02-17,College life,35.48,simulated
+2025-02-18,College life,38.02,simulated
+2025-02-19,College life,36.66,simulated
+2025-02-20,College life,36.19,simulated
+2025-02-21,College life,37.42,simulated
+2025-02-22,College life,40.78,simulated
+2025-02-23,College life,41.34,simulated
+2025-02-24,College life,40.79,simulated
+2025-02-25,College life,39.04,simulated
+2025-02-26,College life,37.31,simulated
+2025-02-27,College life,31.11,simulated
+2025-02-28,College life,39.42,simulated
+2025-03-01,College life,31.66,simulated
+2025-03-02,College life,32.94,simulated
+2025-03-03,College life,38.48,simulated
+2025-03-04,College life,40.04,simulated
+2025-03-05,College life,38.22,simulated
+2025-03-06,College life,44.55,simulated
+2025-03-07,College life,41.72,simulated
+2025-03-08,College life,40.02,simulated
+2025-03-09,College life,45.39,simulated
+2025-03-10,College life,46.42,simulated
+2025-03-11,College life,43.78,simulated
+2025-03-12,College life,40.47,simulated
+2025-03-13,College life,41.71,simulated
+2025-03-14,College life,39.62,simulated
+2025-03-15,College life,44.45,simulated
+2025-03-16,College life,42.06,simulated
+2025-03-17,College life,44.87,simulated
+2025-03-18,College life,47.3,simulated
+2025-03-19,College life,41.23,simulated
+2025-03-20,College life,44.07,simulated
+2025-03-21,College life,47.02,simulated
+2025-03-22,College life,49.07,simulated
+2025-03-23,College life,48.43,simulated
+2025-03-24,College life,49.78,simulated
+2025-03-25,College life,49.15,simulated
+2025-03-26,College life,47.58,simulated
+2025-03-27,College life,50.98,simulated
+2025-03-28,College life,52.59,simulated
+2025-03-29,College life,52.92,simulated
+2025-03-30,College life,54.79,simulated
+2025-03-31,College life,56.29,simulated
+2025-04-01,College life,57.64,simulated
+2025-04-02,College life,54.23,simulated
+2025-04-03,College life,51.91,simulated
+2025-04-04,College life,60.93,simulated
+2025-04-05,College life,58.72,simulated
+2025-04-06,College life,55.11,simulated
+2025-04-07,College life,59.18,simulated
+2025-04-08,College life,61.9,simulated
+2025-04-09,College life,64.19,simulated
+2025-04-10,College life,60.02,simulated
+2025-04-11,College life,62.68,simulated
+2025-04-12,College life,56.07,simulated
+2025-04-13,College life,59.74,simulated
+2025-04-14,College life,58.96,simulated
+2025-04-15,College life,61.07,simulated
+2025-04-16,College life,64.91,simulated
+2025-04-17,College life,60.83,simulated
+2025-04-18,College life,57.23,simulated
+2025-04-19,College life,56.18,simulated
+2025-04-20,College life,64.79,simulated
+2025-04-21,College life,61.25,simulated
+2025-04-22,College life,60.88,simulated
+2025-04-23,College life,58.29,simulated
+2025-04-24,College life,59.89,simulated
+2025-04-25,College life,55.85,simulated
+2025-04-26,College life,59.68,simulated
+2025-04-27,College life,54.67,simulated
+2025-04-28,College life,56.78,simulated
+2025-04-29,College life,55.56,simulated
+2025-04-30,College life,47.34,simulated
+2025-05-01,College life,55.67,simulated
+2025-05-02,College life,53.61,simulated
+2025-05-03,College life,55.26,simulated
+2025-05-04,College life,55.47,simulated
+2025-05-05,College life,60.34,simulated
+2025-05-06,College life,55.51,simulated
+2025-05-07,College life,55.17,simulated
+2025-05-08,College life,55.23,simulated
+2025-05-09,College life,55.93,simulated
+2025-05-10,College life,54.27,simulated
+2025-05-11,College life,53.35,simulated
+2025-05-12,College life,54.25,simulated
+2025-05-13,College life,44.47,simulated
+2025-05-14,College life,57.66,simulated
+2025-05-15,College life,55.83,simulated
+2025-05-16,College life,51.41,simulated
+2025-05-17,College life,46.23,simulated
+2025-05-18,College life,53.85,simulated
+2025-05-19,College life,47.91,simulated
+2025-05-20,College life,51.4,simulated
+2025-05-21,College life,45.79,simulated
+2025-05-22,College life,56.19,simulated
+2025-05-23,College life,45.09,simulated
+2025-05-24,College life,49.57,simulated
+2025-05-25,College life,42.98,simulated
+2025-05-26,College life,49.24,simulated
+2025-05-27,College life,48.15,simulated
+2025-05-28,College life,52.93,simulated
+2025-05-29,College life,48.38,simulated
+2025-05-30,College life,53.25,simulated
+2025-05-31,College life,46.98,simulated
+2025-06-01,College life,49.46,simulated
+2025-06-02,College life,49.81,simulated
+2025-06-03,College life,52.4,simulated
+2025-06-04,College life,52.39,simulated
+2025-06-05,College life,53.84,simulated
+2025-06-06,College life,52.91,simulated
+2025-06-07,College life,54.55,simulated
+2025-06-08,College life,50.37,simulated
+2025-06-09,College life,54.75,simulated
+2025-06-10,College life,58.96,simulated
+2025-06-11,College life,49.67,simulated
+2025-06-12,College life,56.77,simulated
+2025-06-13,College life,57.95,simulated
+2025-06-14,College life,60.93,simulated
+2025-06-15,College life,59.37,simulated
+2025-06-16,College life,58.16,simulated
+2025-06-17,College life,59.82,simulated
+2025-06-18,College life,57.0,simulated
+2025-06-19,College life,58.72,simulated
+2025-06-20,College life,56.56,simulated
+2025-06-21,College life,65.71,simulated
+2025-06-22,College life,63.28,simulated
+2025-06-23,College life,59.86,simulated
+2025-06-24,College life,64.09,simulated
+2025-06-25,College life,67.4,simulated
+2025-06-26,College life,67.54,simulated
+2025-06-27,College life,62.41,simulated
+2025-06-28,College life,56.39,simulated
+2025-06-29,College life,67.56,simulated
+2025-06-30,College life,64.28,simulated
+2025-07-01,College life,69.34,simulated
+2025-07-02,College life,70.83,simulated
+2025-07-03,College life,71.79,simulated
+2025-07-04,College life,74.13,simulated
+2025-07-05,College life,73.02,simulated
+2025-07-06,College life,74.94,simulated
+2025-07-07,College life,74.17,simulated
+2025-07-08,College life,74.74,simulated
+2025-07-09,College life,70.49,simulated
+2025-07-10,College life,66.98,simulated
+2025-07-11,College life,78.48,simulated
+2025-07-12,College life,71.38,simulated
+2025-07-13,College life,74.99,simulated
+2025-07-14,College life,69.73,simulated
+2025-07-15,College life,74.31,simulated
+2025-07-16,College life,64.09,simulated
+2025-07-17,College life,70.15,simulated
+2025-07-18,College life,71.01,simulated
+2025-07-19,College life,72.59,simulated
+2025-07-20,College life,74.27,simulated
+2025-07-21,College life,67.59,simulated
+2025-07-22,College life,72.64,simulated
+2025-07-23,College life,74.1,simulated
+2025-07-24,College life,77.19,simulated
+2025-07-25,College life,71.98,simulated
+2025-07-26,College life,68.16,simulated
+2025-07-27,College life,65.38,simulated
+2025-07-28,College life,74.32,simulated
+2025-07-29,College life,70.66,simulated
+2025-07-30,College life,67.99,simulated
+2025-07-31,College life,62.79,simulated
+2025-08-01,College life,64.44,simulated
+2025-08-02,College life,68.7,simulated
+2025-08-03,College life,67.43,simulated
+2025-08-04,College life,60.1,simulated
+2025-08-05,College life,67.41,simulated
+2025-08-06,College life,60.38,simulated
+2025-08-07,College life,68.72,simulated
+2025-08-08,College life,64.87,simulated
+2025-08-09,College life,62.45,simulated
+2025-08-10,College life,66.43,simulated
+2025-08-11,College life,64.15,simulated
+2025-08-12,College life,66.71,simulated
+2025-08-13,College life,62.64,simulated
+2025-08-14,College life,62.51,simulated
+2025-08-15,College life,60.96,simulated
+2025-08-16,College life,62.35,simulated
+2025-08-17,College life,66.43,simulated
+2025-08-18,College life,59.63,simulated
+2025-08-19,College life,62.92,simulated
+2025-08-20,College life,58.21,simulated
+2025-08-21,College life,54.56,simulated
+2025-08-22,College life,61.33,simulated
+2025-08-23,College life,61.8,simulated
+2025-08-24,College life,60.38,simulated
+2025-08-25,College life,56.28,simulated
+2025-08-26,College life,61.78,simulated
+2025-08-27,College life,61.8,simulated
+2025-08-28,College life,58.51,simulated
+2025-08-29,College life,57.33,simulated
+2025-08-30,College life,60.88,simulated
+2025-08-31,College life,63.89,simulated
+2025-09-01,College life,63.51,simulated
+2025-09-02,College life,59.98,simulated
+2025-09-03,College life,63.43,simulated
+2025-09-04,College life,66.11,simulated
+2025-09-05,College life,60.39,simulated
+2025-09-06,College life,64.59,simulated
+2025-09-07,College life,68.94,simulated
+2025-09-08,College life,61.65,simulated
+2025-09-09,College life,69.51,simulated
+2025-09-10,College life,71.5,simulated
+2025-09-11,College life,66.59,simulated
+2025-09-12,College life,66.86,simulated
+2025-09-13,College life,71.63,simulated
+2025-09-14,College life,68.64,simulated
+2025-09-15,College life,62.81,simulated
+2025-09-16,College life,70.25,simulated
+2025-09-17,College life,72.64,simulated
+2025-09-18,College life,74.13,simulated
+2025-09-19,College life,69.95,simulated
+2025-09-20,College life,72.46,simulated
+2025-09-21,College life,76.88,simulated
+2025-09-22,College life,74.43,simulated
+2025-09-23,College life,70.68,simulated
+2025-09-24,College life,79.62,simulated
+2025-09-25,College life,75.89,simulated
+2025-09-26,College life,80.41,simulated
+2025-09-27,College life,73.53,simulated
+2025-09-28,College life,77.91,simulated
+2025-09-29,College life,80.34,simulated
+2025-09-30,College life,79.05,simulated
+2025-10-01,College life,76.24,simulated
+2025-10-02,College life,73.08,simulated
+2025-10-03,College life,85.22,simulated
+2025-10-04,College life,81.77,simulated
+2025-10-05,College life,84.87,simulated
+2025-10-06,College life,84.47,simulated
+2025-10-07,College life,83.74,simulated
+2025-10-08,College life,81.22,simulated
+2025-10-09,College life,83.85,simulated
+2025-10-10,College life,86.83,simulated
+2025-10-11,College life,82.9,simulated
+2025-10-12,College life,88.43,simulated
+2025-10-13,College life,78.26,simulated
+2025-10-14,College life,77.94,simulated
+2025-10-15,College life,85.69,simulated
+2025-10-16,College life,80.19,simulated
+2025-10-17,College life,88.67,simulated
+2025-10-18,College life,86.4,simulated
+2025-10-19,College life,86.98,simulated
+2025-10-20,College life,84.66,simulated
+2025-10-21,College life,79.0,simulated
+2025-10-22,College life,76.51,simulated
+2025-10-23,College life,85.68,simulated
+2025-10-24,College life,76.38,simulated
+2025-10-25,College life,85.29,simulated
+2025-10-26,College life,82.18,simulated
+2025-10-27,College life,79.56,simulated
+2025-10-28,College life,80.72,simulated
+2025-10-29,College life,80.38,simulated
+2025-10-30,College life,77.96,simulated
+2025-10-31,College life,82.42,simulated
+2025-11-01,College life,81.89,simulated
+2025-11-02,College life,77.75,simulated
+2025-11-03,College life,75.05,simulated
+2025-11-04,College life,80.34,simulated
+2025-11-05,College life,69.93,simulated
+2025-11-06,College life,76.92,simulated
+2025-11-07,College life,77.4,simulated
+2025-11-08,College life,72.31,simulated
+2025-11-09,College life,77.35,simulated
+2025-11-10,College life,73.99,simulated
+2025-11-11,College life,72.1,simulated
+2025-11-12,College life,76.32,simulated
+2025-11-13,College life,69.9,simulated
+2025-11-14,College life,75.51,simulated
+2025-11-15,College life,66.73,simulated
+2025-11-16,College life,73.34,simulated
+2025-11-17,College life,72.45,simulated
+2025-11-18,College life,70.57,simulated
+2025-11-19,College life,73.27,simulated
+2025-11-20,College life,71.81,simulated
+2025-11-21,College life,75.19,simulated
+2025-11-22,College life,73.73,simulated
+2025-11-23,College life,73.46,simulated
+2025-11-24,College life,73.08,simulated
+2025-11-25,College life,70.92,simulated
+2025-11-26,College life,71.61,simulated
+2025-11-27,College life,73.47,simulated
+2025-11-28,College life,72.46,simulated
+2025-11-29,College life,76.61,simulated
+2025-11-30,College life,73.88,simulated
+2025-12-01,College life,75.09,simulated
+2025-12-02,College life,70.15,simulated
+2025-12-03,College life,77.62,simulated
+2025-12-04,College life,73.51,simulated
+2025-12-05,College life,72.62,simulated
+2025-12-06,College life,81.2,simulated
+2025-12-07,College life,78.91,simulated
+2025-12-08,College life,80.32,simulated
+2025-12-09,College life,79.34,simulated
+2025-12-10,College life,78.32,simulated
+2025-12-11,College life,78.39,simulated
+2025-12-12,College life,82.21,simulated
+2025-12-13,College life,83.93,simulated
+2025-12-14,College life,81.0,simulated
+2025-12-15,College life,88.1,simulated
+2025-12-16,College life,81.97,simulated
+2025-12-17,College life,79.07,simulated
+2025-12-18,College life,78.77,simulated
+2025-12-19,College life,79.55,simulated
+2025-12-20,College life,84.05,simulated
+2025-12-21,College life,85.26,simulated
+2025-12-22,College life,88.65,simulated
+2025-12-23,College life,87.16,simulated
+2025-12-24,College life,90.4,simulated
+2025-12-25,College life,88.61,simulated
+2025-12-26,College life,89.1,simulated
+2025-12-27,College life,87.88,simulated
+2025-12-28,College life,94.42,simulated
+2025-12-29,College life,86.06,simulated
+2025-12-30,College life,92.04,simulated
+2025-12-31,College life,91.03,simulated

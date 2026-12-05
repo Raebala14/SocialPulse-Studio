@@ -1,0 +1,57 @@
+date,topic,forecast_interest
+2026-01-01,Academic pressure,53.82
+2026-01-02,Academic pressure,54.4
+2026-01-03,Academic pressure,54.97
+2026-01-04,Academic pressure,55.51
+2026-01-05,Academic pressure,56.04
+2026-01-06,Academic pressure,56.54
+2026-01-07,Academic pressure,57.01
+2026-01-01,Social anxiety,63.89
+2026-01-02,Social anxiety,64.07
+2026-01-03,Social anxiety,64.22
+2026-01-04,Social anxiety,64.32
+2026-01-05,Social anxiety,64.38
+2026-01-06,Social anxiety,64.4
+2026-01-07,Social anxiety,64.39
+2026-01-01,Loneliness,66.26
+2026-01-02,Loneliness,65.93
+2026-01-03,Loneliness,65.57
+2026-01-04,Loneliness,65.18
+2026-01-05,Loneliness,64.77
+2026-01-06,Loneliness,64.34
+2026-01-07,Loneliness,63.9
+2026-01-01,Relationships,63.67
+2026-01-02,Relationships,63.23
+2026-01-03,Relationships,62.8
+2026-01-04,Relationships,62.38
+2026-01-05,Relationships,61.98
+2026-01-06,Relationships,61.59
+2026-01-07,Relationships,61.23
+2026-01-01,Procrastination,62.51
+2026-01-02,Procrastination,62.45
+2026-01-03,Procrastination,62.42
+2026-01-04,Procrastination,62.44
+2026-01-05,Procrastination,62.49
+2026-01-06,Procrastination,62.58
+2026-01-07,Procrastination,62.71
+2026-01-01,Career uncertainty,68.65
+2026-01-02,Career uncertainty,69.12
+2026-01-03,Career uncertainty,69.62
+2026-01-04,Career uncertainty,70.14
+2026-01-05,Career uncertainty,70.69
+2026-01-06,Career uncertainty,71.27
+2026-01-07,Career uncertainty,71.86
+2026-01-01,Friendship,80.43
+2026-01-02,Friendship,81.11
+2026-01-03,Friendship,81.78
+2026-01-04,Friendship,82.44
+2026-01-05,Friendship,83.1
+2026-01-06,Friendship,83.74
+2026-01-07,Friendship,84.37
+2026-01-01,College life,92.76
+2026-01-02,College life,93.17
+2026-01-03,College life,93.53
+2026-01-04,College life,93.86
+2026-01-05,College life,94.15
+2026-01-06,College life,94.39
+2026-01-07,College life,94.6

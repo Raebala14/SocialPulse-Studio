@@ -1,0 +1,1302 @@
+comment_id,post_id,comment_text,label,template_group,source,prediction
+C00007,P0106,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C00029,P0521,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C00032,P0248,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C00033,P0314,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00035,P0042,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C00044,P0525,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C00045,P0533,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00046,P0207,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00047,P0555,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C00066,P0278,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C00070,P0005,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C00074,P0605,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C00083,P0573,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C00086,P0279,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C00089,P0495,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C00096,P0423,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00107,P0523,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C00111,P0280,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C00119,P0368,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C00120,P0097,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C00121,P0138,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C00125,P0201,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C00127,P0378,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C00131,P0556,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C00134,P0382,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C00148,P0631,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00151,P0263,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C00154,P0337,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C00155,P0105,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C00161,P0222,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C00162,P0598,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C00172,P0431,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C00173,P0437,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C00176,P0148,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C00183,P0300,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C00185,P0528,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C00186,P0457,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C00196,P0293,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C00197,P0625,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C00199,P0098,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C00200,P0011,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C00210,P0060,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C00214,P0083,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C00215,P0027,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C00216,P0579,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C00232,P0013,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C00234,P0027,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C00235,P0524,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00237,P0242,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C00240,P0018,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C00248,P0357,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C00249,P0445,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C00250,P0316,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C00253,P0455,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00254,P0596,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C00260,P0602,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C00262,P0465,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C00264,P0192,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C00265,P0068,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C00268,P0345,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C00271,P0392,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C00277,P0238,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C00284,P0330,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C00285,P0227,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C00286,P0348,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C00287,P0092,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C00294,P0099,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C00298,P0084,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C00299,P0387,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C00305,P0427,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C00308,P0060,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C00309,P0013,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C00315,P0256,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C00322,P0141,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C00324,P0494,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C00328,P0482,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C00329,P0550,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C00337,P0538,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00339,P0392,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C00341,P0014,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C00360,P0280,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C00364,P0606,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C00367,P0047,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C00368,P0546,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C00370,P0259,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C00373,P0291,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C00376,P0601,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C00378,P0098,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C00383,P0182,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00384,P0483,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C00386,P0178,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C00387,P0306,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00390,P0451,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C00392,P0110,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C00393,P0351,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C00398,P0129,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C00401,P0261,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C00407,P0251,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C00410,P0024,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C00417,P0270,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C00427,P0281,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C00429,P0168,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C00437,P0039,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C00440,P0567,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C00443,P0377,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C00447,P0253,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C00448,P0589,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C00456,P0344,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C00457,P0473,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C00458,P0029,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C00464,P0591,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C00471,P0640,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C00472,P0435,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C00481,P0142,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C00484,P0303,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C00486,P0537,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00488,P0119,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C00493,P0010,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C00498,P0023,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00505,P0551,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C00511,P0508,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00514,P0487,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C00515,P0449,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C00518,P0207,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00521,P0037,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C00522,P0399,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C00524,P0570,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C00526,P0218,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C00536,P0544,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00540,P0310,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C00542,P0630,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C00543,P0256,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C00544,P0157,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C00546,P0032,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C00547,P0513,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C00548,P0372,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00549,P0396,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00550,P0401,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C00551,P0277,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C00555,P0136,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C00558,P0367,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C00563,P0069,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C00566,P0386,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C00570,P0424,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C00571,P0587,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C00573,P0217,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00578,P0130,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00579,P0050,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C00580,P0484,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C00582,P0314,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C00584,P0343,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C00585,P0207,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C00587,P0468,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C00590,P0198,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C00591,P0236,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C00592,P0360,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C00593,P0083,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00595,P0270,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C00596,P0384,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C00598,P0517,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C00602,P0627,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C00603,P0358,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00606,P0629,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C00613,P0539,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C00628,P0224,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00631,P0116,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C00633,P0446,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C00639,P0423,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00640,P0231,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C00642,P0549,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C00643,P0457,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C00646,P0050,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C00647,P0374,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C00648,P0033,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C00655,P0392,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C00659,P0454,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C00660,P0476,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C00661,P0158,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C00663,P0286,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C00667,P0289,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C00668,P0477,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C00670,P0077,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C00674,P0534,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C00675,P0238,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C00687,P0229,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C00691,P0466,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C00701,P0639,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C00703,P0634,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C00712,P0476,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C00715,P0607,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C00719,P0347,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C00727,P0616,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C00734,P0546,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C00736,P0591,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C00739,P0182,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C00744,P0394,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C00747,P0082,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C00748,P0305,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C00749,P0340,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C00750,P0499,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C00751,P0402,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C00753,P0266,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C00755,P0309,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C00760,P0044,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C00762,P0104,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00763,P0130,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00765,P0175,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C00777,P0484,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C00789,P0520,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C00801,P0114,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C00802,P0278,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C00808,P0238,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C00811,P0590,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C00815,P0020,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C00816,P0496,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C00819,P0567,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C00820,P0295,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C00823,P0544,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00825,P0219,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C00826,P0020,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C00831,P0398,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C00840,P0265,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C00844,P0010,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C00850,P0147,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C00856,P0395,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C00857,P0472,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C00862,P0148,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C00869,P0177,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C00871,P0434,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C00874,P0186,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C00880,P0281,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C00882,P0622,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C00884,P0349,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C00895,P0172,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C00898,P0631,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C00899,P0470,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C00901,P0453,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C00905,P0029,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00907,P0226,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C00908,P0621,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C00913,P0538,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C00914,P0553,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C00922,P0427,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C00926,P0517,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C00936,P0493,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C00937,P0265,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C00941,P0582,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C00942,P0042,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C00946,P0002,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C00952,P0277,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C00959,P0539,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C00960,P0207,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C00965,P0333,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C00966,P0520,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C00972,P0333,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C00991,P0582,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C01003,P0301,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C01004,P0184,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C01008,P0389,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C01011,P0350,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C01017,P0475,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C01026,P0358,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C01032,P0510,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C01037,P0413,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C01041,P0014,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C01042,P0408,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C01057,P0223,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C01072,P0041,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C01076,P0395,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01085,P0083,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C01091,P0296,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C01092,P0474,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C01099,P0036,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C01103,P0474,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01111,P0452,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C01113,P0044,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C01119,P0033,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C01122,P0015,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C01124,P0351,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C01132,P0342,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C01136,P0326,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C01142,P0556,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C01143,P0443,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C01145,P0170,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C01155,P0179,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C01156,P0409,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C01165,P0439,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C01167,P0453,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01168,P0031,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C01169,P0563,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C01180,P0578,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C01182,P0242,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C01188,P0296,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C01192,P0055,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C01193,P0619,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01195,P0092,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C01197,P0227,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C01200,P0189,Please add subtitles to this academic pressure post,Neutral,Neutral-10,simulated,Relatable
+C01201,P0632,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C01203,P0062,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C01209,P0395,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01211,P0425,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C01215,P0639,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C01219,P0549,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C01223,P0523,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C01233,P0631,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C01234,P0472,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C01235,P0390,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C01236,P0544,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C01243,P0338,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C01244,P0060,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C01255,P0605,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C01258,P0293,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C01264,P0234,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C01265,P0392,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C01270,P0242,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C01275,P0098,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C01277,P0292,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C01282,P0077,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C01290,P0334,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01292,P0558,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C01294,P0402,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C01295,P0546,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C01303,P0590,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C01306,P0230,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C01312,P0310,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C01314,P0635,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C01319,P0213,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C01320,P0208,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C01323,P0432,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C01327,P0436,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C01329,P0500,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C01332,P0485,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C01343,P0175,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C01348,P0189,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C01349,P0054,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C01351,P0280,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C01352,P0374,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C01357,P0399,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C01359,P0576,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01367,P0545,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C01371,P0500,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C01376,P0390,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C01382,P0602,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C01386,P0634,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01387,P0238,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C01389,P0401,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C01394,P0381,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C01395,P0471,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C01397,P0601,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C01398,P0476,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C01401,P0086,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C01407,P0049,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C01413,P0376,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C01414,P0316,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01415,P0348,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C01419,P0124,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C01423,P0586,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C01426,P0280,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C01427,P0374,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01430,P0025,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C01432,P0337,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C01439,P0487,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C01443,P0186,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01446,P0235,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C01454,P0381,Please add subtitles to this academic pressure post,Neutral,Neutral-10,simulated,Relatable
+C01464,P0372,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C01465,P0370,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01470,P0092,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C01475,P0014,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C01478,P0487,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C01481,P0494,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C01483,P0236,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C01487,P0465,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C01495,P0164,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C01496,P0386,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C01497,P0373,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C01501,P0510,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C01502,P0384,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C01503,P0213,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C01507,P0307,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C01510,P0091,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C01517,P0509,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C01518,P0178,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C01522,P0554,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01529,P0367,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C01538,P0449,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C01540,P0439,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C01541,P0013,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C01548,P0630,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C01557,P0336,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01559,P0451,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C01566,P0123,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C01569,P0489,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C01572,P0570,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C01574,P0330,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C01575,P0003,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C01580,P0480,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C01586,P0174,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01587,P0426,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C01589,P0171,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C01592,P0168,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C01593,P0073,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C01601,P0203,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C01602,P0605,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01603,P0283,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C01608,P0060,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01611,P0522,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C01615,P0601,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C01617,P0075,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C01619,P0344,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C01622,P0051,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C01626,P0611,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C01632,P0568,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C01637,P0541,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C01645,P0508,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C01651,P0242,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C01652,P0289,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C01653,P0635,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01675,P0561,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C01677,P0575,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C01679,P0603,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C01683,P0162,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C01685,P0328,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C01687,P0546,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C01689,P0493,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C01690,P0491,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C01696,P0092,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C01699,P0188,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C01703,P0484,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C01707,P0234,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C01708,P0171,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C01712,P0343,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01720,P0344,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01722,P0397,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C01724,P0074,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C01731,P0534,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C01738,P0375,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C01741,P0128,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C01744,P0405,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C01754,P0457,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C01755,P0270,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C01756,P0612,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C01757,P0282,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C01769,P0086,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C01770,P0569,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C01777,P0580,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C01780,P0400,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C01781,P0286,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C01787,P0199,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C01792,P0063,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C01793,P0249,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C01796,P0485,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C01798,P0344,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C01806,P0437,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C01808,P0218,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C01820,P0011,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C01822,P0348,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01824,P0367,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C01827,P0480,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C01828,P0083,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C01831,P0031,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C01835,P0188,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C01844,P0136,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C01848,P0203,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C01852,P0396,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C01853,P0565,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C01857,P0085,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C01858,P0073,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C01861,P0344,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C01867,P0474,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01870,P0140,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C01875,P0278,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C01889,P0601,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C01900,P0306,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C01904,P0579,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C01907,P0271,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C01912,P0132,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C01920,P0252,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C01926,P0125,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C01933,P0273,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C01935,P0511,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C01937,P0591,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C01938,P0502,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C01948,P0285,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C01949,P0125,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C01955,P0306,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C01961,P0288,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C01962,P0425,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C01969,P0547,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C01970,P0551,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C01971,P0036,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C01973,P0620,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C01975,P0069,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C01983,P0454,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C01990,P0214,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C01993,P0592,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C01997,P0291,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C02001,P0202,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02002,P0475,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C02003,P0482,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C02007,P0540,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C02011,P0024,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C02021,P0298,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C02026,P0243,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C02030,P0590,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C02031,P0461,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C02033,P0367,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C02035,P0050,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C02036,P0183,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C02040,P0166,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C02041,P0089,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C02042,P0028,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C02043,P0623,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C02045,P0325,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C02048,P0621,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C02049,P0182,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C02050,P0386,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C02058,P0247,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C02061,P0522,Please add subtitles to this academic pressure post,Neutral,Neutral-10,simulated,Relatable
+C02062,P0267,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C02067,P0542,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C02072,P0128,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C02077,P0259,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C02083,P0420,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C02085,P0282,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02088,P0011,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C02093,P0364,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C02094,P0381,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C02099,P0610,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C02103,P0063,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C02109,P0624,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C02113,P0387,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C02123,P0505,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C02127,P0124,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C02137,P0137,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C02138,P0595,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02145,P0484,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C02150,P0145,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02151,P0161,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C02152,P0486,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C02154,P0126,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02157,P0576,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C02159,P0150,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C02161,P0439,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C02167,P0318,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C02170,P0541,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C02171,P0465,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C02177,P0540,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C02180,P0149,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C02181,P0467,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C02188,P0096,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C02190,P0587,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C02205,P0594,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C02224,P0602,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C02228,P0529,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C02230,P0632,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C02235,P0312,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C02238,P0192,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C02240,P0111,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C02246,P0196,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C02248,P0453,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C02252,P0266,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C02253,P0515,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C02259,P0175,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C02260,P0164,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C02265,P0381,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C02274,P0434,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02276,P0191,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C02277,P0554,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C02279,P0230,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C02284,P0338,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C02289,P0290,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C02295,P0591,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C02300,P0323,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C02302,P0348,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C02304,P0355,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C02305,P0144,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C02318,P0218,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C02320,P0575,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C02333,P0305,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C02338,P0383,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C02339,P0584,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C02343,P0046,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C02348,P0215,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C02354,P0611,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C02356,P0432,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C02358,P0225,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02362,P0180,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C02363,P0292,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C02365,P0340,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C02369,P0247,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C02371,P0630,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02375,P0296,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C02376,P0619,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C02379,P0451,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C02382,P0535,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C02384,P0083,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C02401,P0097,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C02407,P0189,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02415,P0288,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C02424,P0319,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C02431,P0237,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02438,P0071,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C02444,P0428,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C02453,P0584,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C02462,P0194,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C02463,P0190,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C02466,P0151,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C02468,P0514,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C02473,P0103,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C02477,P0169,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C02479,P0222,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02481,P0335,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C02484,P0486,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C02485,P0636,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C02487,P0323,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C02491,P0363,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02492,P0601,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C02493,P0012,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C02501,P0191,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C02503,P0359,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02504,P0620,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C02511,P0626,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C02512,P0387,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02514,P0514,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C02521,P0364,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C02523,P0055,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C02529,P0172,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C02532,P0126,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C02538,P0559,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C02541,P0603,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C02553,P0264,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C02557,P0462,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C02558,P0305,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C02564,P0208,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C02565,P0320,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C02568,P0103,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C02571,P0078,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C02573,P0466,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C02579,P0048,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C02581,P0143,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C02584,P0390,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C02591,P0355,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C02600,P0177,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C02601,P0335,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C02603,P0590,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C02605,P0203,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C02608,P0416,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C02609,P0435,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C02618,P0593,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C02620,P0054,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C02626,P0218,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C02632,P0638,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C02633,P0385,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C02634,P0505,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C02635,P0092,Please add subtitles to this academic pressure post,Neutral,Neutral-10,simulated,Relatable
+C02644,P0450,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C02646,P0297,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C02652,P0186,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C02656,P0600,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C02658,P0179,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C02660,P0258,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C02676,P0620,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C02677,P0163,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C02689,P0511,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02697,P0255,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C02698,P0148,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C02707,P0314,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C02710,P0451,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C02711,P0430,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C02716,P0388,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C02722,P0084,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C02724,P0069,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C02726,P0349,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C02728,P0487,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C02730,P0496,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C02731,P0269,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C02738,P0031,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C02740,P0241,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C02744,P0374,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C02745,P0458,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C02752,P0365,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C02754,P0018,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C02758,P0132,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C02766,P0556,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C02767,P0157,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C02768,P0227,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C02773,P0120,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C02779,P0034,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C02780,P0318,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C02785,P0183,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C02789,P0488,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C02797,P0164,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02801,P0379,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C02802,P0495,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C02803,P0247,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C02806,P0637,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C02816,P0625,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C02819,P0098,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C02824,P0373,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C02828,P0103,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C02830,P0299,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C02831,P0528,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C02833,P0545,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C02841,P0295,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C02845,P0018,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C02849,P0106,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C02855,P0526,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C02856,P0286,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C02864,P0615,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C02869,P0067,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C02871,P0147,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C02875,P0531,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C02879,P0563,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C02882,P0091,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C02883,P0021,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C02886,P0602,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C02889,P0441,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C02890,P0212,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C02892,P0407,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C02894,P0564,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C02895,P0574,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C02897,P0152,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02898,P0031,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C02900,P0014,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C02911,P0104,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C02916,P0302,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C02929,P0045,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C02932,P0389,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C02935,P0198,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C02936,P0041,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02937,P0227,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C02942,P0216,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C02946,P0156,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C02947,P0266,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C02950,P0575,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C02953,P0325,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C02963,P0260,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C02964,P0238,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C02966,P0282,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C02967,P0249,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C02968,P0396,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C02970,P0350,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C02975,P0166,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C02979,P0433,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C02986,P0543,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C02990,P0016,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C02991,P0371,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C02992,P0048,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C02993,P0298,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C02994,P0582,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C02995,P0333,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C02996,P0630,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C03001,P0603,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C03009,P0231,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C03010,P0458,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03012,P0336,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C03013,P0603,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C03014,P0612,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C03015,P0227,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C03021,P0346,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C03023,P0060,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C03025,P0398,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C03029,P0598,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03033,P0315,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C03034,P0353,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C03036,P0468,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C03040,P0158,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C03043,P0396,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C03047,P0013,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C03057,P0507,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C03060,P0425,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C03065,P0633,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C03074,P0362,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C03077,P0180,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C03081,P0635,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C03083,P0437,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C03085,P0377,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C03087,P0537,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C03091,P0223,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C03094,P0218,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C03096,P0457,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C03100,P0518,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C03103,P0510,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C03107,P0107,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03110,P0339,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C03115,P0084,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C03120,P0074,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C03125,P0522,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03127,P0313,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C03138,P0580,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03156,P0536,Please add subtitles to this academic pressure post,Neutral,Neutral-10,simulated,Relatable
+C03157,P0565,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C03159,P0533,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C03160,P0155,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C03163,P0379,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C03164,P0548,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C03167,P0221,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03172,P0638,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C03173,P0500,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C03184,P0394,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C03194,P0159,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C03199,P0477,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03201,P0064,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C03203,P0367,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C03209,P0540,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C03210,P0282,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C03215,P0386,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C03216,P0213,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C03219,P0350,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03223,P0522,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03224,P0258,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C03225,P0228,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C03234,P0559,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C03235,P0224,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C03236,P0458,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03240,P0304,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C03241,P0340,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C03254,P0546,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C03258,P0410,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C03266,P0069,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C03270,P0432,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C03272,P0390,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C03275,P0011,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C03277,P0640,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C03283,P0621,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C03285,P0623,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C03291,P0141,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C03296,P0446,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C03308,P0508,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C03312,P0479,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C03320,P0520,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C03322,P0515,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C03324,P0583,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C03326,P0222,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03332,P0163,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C03333,P0184,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C03335,P0198,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C03345,P0434,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C03346,P0188,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C03355,P0434,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03356,P0538,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C03366,P0092,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C03369,P0300,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C03371,P0548,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C03374,P0212,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C03378,P0381,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03379,P0119,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C03380,P0328,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C03384,P0381,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C03386,P0444,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C03387,P0205,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C03390,P0028,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C03395,P0356,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03405,P0273,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03407,P0074,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C03408,P0511,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C03418,P0470,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C03422,P0254,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C03425,P0464,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C03427,P0379,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C03430,P0219,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C03433,P0003,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C03450,P0539,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C03451,P0354,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C03453,P0389,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C03454,P0247,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C03455,P0029,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C03456,P0364,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C03461,P0496,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C03471,P0504,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C03474,P0053,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C03477,P0358,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C03484,P0113,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C03487,P0595,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03494,P0082,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C03495,P0007,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C03499,P0086,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C03500,P0332,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C03501,P0156,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C03511,P0033,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03515,P0240,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03519,P0475,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03525,P0622,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03529,P0213,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C03537,P0186,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C03543,P0066,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C03553,P0218,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C03557,P0528,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C03559,P0496,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C03560,P0275,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03568,P0351,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C03570,P0266,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C03574,P0461,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C03585,P0355,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C03590,P0084,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C03595,P0583,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C03596,P0494,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03599,P0148,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C03601,P0102,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C03604,P0076,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C03605,P0234,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C03606,P0212,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C03609,P0078,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C03612,P0013,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C03613,P0126,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C03614,P0450,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C03617,P0327,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C03623,P0464,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C03625,P0581,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C03630,P0184,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C03633,P0408,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03638,P0602,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C03639,P0358,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C03641,P0445,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C03649,P0220,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C03650,P0524,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C03651,P0540,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C03652,P0340,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C03653,P0489,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C03663,P0125,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C03664,P0310,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C03667,P0343,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C03669,P0499,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C03670,P0195,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C03678,P0161,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C03681,P0233,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C03696,P0599,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C03699,P0211,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C03701,P0496,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C03715,P0446,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C03718,P0189,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C03738,P0591,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C03741,P0076,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C03743,P0304,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C03752,P0211,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C03754,P0399,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C03755,P0302,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C03756,P0314,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C03757,P0296,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C03758,P0140,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C03761,P0077,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03762,P0087,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C03763,P0209,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C03767,P0434,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03770,P0525,Please add subtitles to this academic pressure post,Neutral,Neutral-10,simulated,Relatable
+C03771,P0583,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C03775,P0601,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C03784,P0346,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C03786,P0187,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C03798,P0219,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C03801,P0529,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C03802,P0041,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C03804,P0559,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C03805,P0437,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C03813,P0356,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03817,P0304,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C03825,P0513,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C03827,P0574,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C03829,P0592,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03832,P0267,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C03834,P0625,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C03835,P0332,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C03843,P0585,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C03846,P0511,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03851,P0452,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C03853,P0191,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C03862,P0022,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C03865,P0599,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C03869,P0205,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C03873,P0104,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C03875,P0408,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C03876,P0214,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C03879,P0138,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C03880,P0052,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C03886,P0280,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C03889,P0135,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C03892,P0130,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C03895,P0089,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C03900,P0496,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C03914,P0010,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C03915,P0080,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C03916,P0617,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C03917,P0195,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C03918,P0432,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C03919,P0117,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C03924,P0502,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C03928,P0056,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C03930,P0468,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C03934,P0353,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C03938,P0320,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C03940,P0144,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C03948,P0004,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C03949,P0464,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C03956,P0283,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C03960,P0312,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C03965,P0274,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C03966,P0012,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C03969,P0615,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C03976,P0454,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C03977,P0455,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C03981,P0171,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C03987,P0598,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C03992,P0057,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C03993,P0387,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C03994,P0598,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C03997,P0138,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C04000,P0121,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C04001,P0512,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C04002,P0245,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04004,P0011,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C04007,P0534,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C04013,P0297,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04014,P0279,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C04019,P0217,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C04026,P0142,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C04028,P0209,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C04035,P0567,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C04040,P0536,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04041,P0112,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C04044,P0238,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C04045,P0193,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C04048,P0484,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C04050,P0167,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C04065,P0277,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C04069,P0321,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C04075,P0310,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C04076,P0337,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C04079,P0481,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C04082,P0332,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C04085,P0427,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04086,P0479,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04088,P0380,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C04096,P0279,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C04106,P0360,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C04113,P0318,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C04115,P0550,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C04116,P0091,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C04122,P0089,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C04125,P0123,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C04130,P0614,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C04134,P0188,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C04140,P0130,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C04144,P0593,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C04147,P0573,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C04151,P0190,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C04154,P0593,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C04165,P0359,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04168,P0311,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C04170,P0263,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C04173,P0359,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C04174,P0220,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04187,P0232,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04189,P0387,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C04195,P0176,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C04208,P0467,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C04215,P0389,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C04219,P0354,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C04220,P0105,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C04222,P0264,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C04224,P0636,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C04227,P0598,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04228,P0231,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C04229,P0201,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C04231,P0107,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04236,P0121,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04237,P0322,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C04248,P0466,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04250,P0249,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C04254,P0004,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C04258,P0167,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C04260,P0416,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C04266,P0235,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C04271,P0003,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C04274,P0213,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C04277,P0611,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C04279,P0467,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C04280,P0028,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C04281,P0352,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C04282,P0567,Finally someone understands my experience of friendship,Relatable,Relatable-7,simulated,Relatable
+C04285,P0628,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C04286,P0574,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C04293,P0503,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C04301,P0102,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C04305,P0408,Please add subtitles to this loneliness post,Neutral,Neutral-10,simulated,Relatable
+C04307,P0178,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C04309,P0452,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C04310,P0378,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C04311,P0244,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C04313,P0305,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C04315,P0458,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C04316,P0542,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C04317,P0556,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C04320,P0498,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04322,P0626,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C04324,P0098,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C04327,P0209,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C04335,P0181,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C04337,P0475,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04338,P0560,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C04342,P0131,Please add subtitles to this academic pressure post,Neutral,Neutral-10,simulated,Relatable
+C04346,P0286,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C04349,P0623,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04352,P0447,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C04359,P0607,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C04360,P0459,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C04364,P0061,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04365,P0257,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C04368,P0010,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04370,P0557,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C04372,P0360,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C04375,P0005,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C04376,P0369,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C04397,P0032,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C04401,P0110,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C04405,P0077,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C04412,P0528,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C04426,P0044,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C04428,P0123,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C04429,P0559,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04436,P0261,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C04439,P0252,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C04443,P0518,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04444,P0109,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C04445,P0549,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C04446,P0446,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C04448,P0161,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04451,P0081,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C04457,P0185,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04464,P0410,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04465,P0636,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04468,P0156,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C04470,P0563,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C04471,P0467,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C04475,P0346,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C04480,P0560,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C04483,P0220,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C04485,P0336,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C04486,P0282,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C04495,P0327,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C04504,P0534,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C04505,P0082,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C04508,P0343,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C04512,P0346,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C04517,P0634,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C04520,P0128,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04523,P0018,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C04534,P0328,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C04536,P0569,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04544,P0141,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04549,P0350,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C04550,P0142,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C04556,P0564,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C04563,P0342,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C04566,P0087,I deal with relationships every week,Relatable,Relatable-10,simulated,Relatable
+C04567,P0120,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04571,P0548,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C04572,P0264,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C04576,P0320,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C04580,P0535,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C04583,P0102,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C04584,P0533,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C04587,P0129,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C04596,P0290,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04604,P0166,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C04608,P0006,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C04617,P0489,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C04626,P0269,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C04633,P0471,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C04636,P0548,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C04638,P0323,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04644,P0546,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C04650,P0183,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C04652,P0307,I deal with college life every week,Relatable,Relatable-10,simulated,Relatable
+C04656,P0472,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C04659,P0186,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C04662,P0165,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C04665,P0070,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C04666,P0412,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C04669,P0467,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C04671,P0635,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C04682,P0231,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C04684,P0247,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C04686,P0630,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C04687,P0028,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C04692,P0178,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C04697,P0325,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C04704,P0551,I thought I was alone in facing relationships,Relatable,Relatable-2,simulated,Neutral
+C04705,P0428,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C04706,P0554,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C04709,P0419,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C04710,P0142,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C04716,P0122,Please add subtitles to this academic pressure post,Neutral,Neutral-10,simulated,Relatable
+C04719,P0215,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04723,P0514,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04725,P0124,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C04730,P0314,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C04733,P0049,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C04735,P0141,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04736,P0068,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C04747,P0142,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C04751,P0218,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C04753,P0389,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C04761,P0526,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C04764,P0405,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C04765,P0212,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04766,P0388,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C04772,P0066,Finally someone understands my experience of academic pressure,Relatable,Relatable-7,simulated,Relatable
+C04773,P0002,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C04776,P0379,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C04780,P0410,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C04781,P0062,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C04782,P0581,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C04787,P0139,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C04797,P0127,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C04800,P0206,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C04802,P0620,Finally someone understands my experience of procrastination,Relatable,Relatable-7,simulated,Relatable
+C04806,P0547,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C04808,P0433,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C04818,P0579,Thanks for posting about academic pressure,Neutral,Neutral-2,simulated,Neutral
+C04820,P0163,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C04830,P0426,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C04833,P0371,Can you share the source for procrastination,Neutral,Neutral-7,simulated,Neutral
+C04837,P0080,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04839,P0236,Thanks for posting about college life,Neutral,Neutral-2,simulated,Neutral
+C04852,P0386,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C04862,P0637,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C04864,P0609,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04867,P0596,Can you share the source for college life,Neutral,Neutral-7,simulated,Neutral
+C04869,P0344,Finally someone understands my experience of career uncertainty,Relatable,Relatable-7,simulated,Relatable
+C04873,P0621,Finally someone understands my experience of social anxiety,Relatable,Relatable-7,simulated,Relatable
+C04875,P0068,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C04879,P0152,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C04880,P0629,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C04883,P0212,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04887,P0062,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C04892,P0194,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04895,P0038,Thanks for posting about procrastination,Neutral,Neutral-2,simulated,Neutral
+C04896,P0587,Can you share the source for academic pressure,Neutral,Neutral-7,simulated,Neutral
+C04899,P0013,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C04902,P0617,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C04903,P0600,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C04907,P0242,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C04908,P0351,Please add subtitles to this relationships post,Neutral,Neutral-10,simulated,Relatable
+C04909,P0369,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C04913,P0071,I thought I was alone in facing college life,Relatable,Relatable-2,simulated,Neutral
+C04920,P0626,I thought I was alone in facing friendship,Relatable,Relatable-2,simulated,Neutral
+C04922,P0338,I thought I was alone in facing social anxiety,Relatable,Relatable-2,simulated,Neutral
+C04923,P0034,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04928,P0479,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C04930,P0121,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04931,P0076,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C04932,P0140,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C04935,P0064,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C04938,P0501,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04940,P0246,Please add subtitles to this academic pressure post,Neutral,Neutral-10,simulated,Relatable
+C04944,P0324,Can you share the source for relationships,Neutral,Neutral-7,simulated,Neutral
+C04946,P0136,I deal with procrastination every week,Relatable,Relatable-10,simulated,Relatable
+C04947,P0496,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C04948,P0569,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C04949,P0356,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C04952,P0498,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C04955,P0188,Can you share the source for loneliness,Neutral,Neutral-7,simulated,Neutral
+C04956,P0013,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C04959,P0204,Can you share the source for friendship,Neutral,Neutral-7,simulated,Neutral
+C04960,P0473,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C04965,P0169,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C04970,P0185,Thanks for posting about loneliness,Neutral,Neutral-2,simulated,Neutral
+C04972,P0406,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C04975,P0444,Finally someone understands my experience of relationships,Relatable,Relatable-7,simulated,Relatable
+C04977,P0046,Can you share the source for career uncertainty,Neutral,Neutral-7,simulated,Neutral
+C04988,P0620,I thought I was alone in facing procrastination,Relatable,Relatable-2,simulated,Neutral
+C04997,P0225,I deal with academic pressure every week,Relatable,Relatable-10,simulated,Relatable
+C05000,P0336,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C05001,P0089,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C05006,P0228,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral
+C05009,P0297,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C05011,P0374,I thought I was alone in facing career uncertainty,Relatable,Relatable-2,simulated,Neutral
+C05019,P0269,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C05020,P0138,Thanks for posting about social anxiety,Neutral,Neutral-2,simulated,Neutral
+C05024,P0359,Finally someone understands my experience of loneliness,Relatable,Relatable-7,simulated,Relatable
+C05029,P0111,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C05038,P0380,Please add subtitles to this college life post,Neutral,Neutral-10,simulated,Relatable
+C05041,P0309,I deal with friendship every week,Relatable,Relatable-10,simulated,Relatable
+C05048,P0138,Please add subtitles to this social anxiety post,Neutral,Neutral-10,simulated,Relatable
+C05049,P0618,Please add subtitles to this friendship post,Neutral,Neutral-10,simulated,Relatable
+C05051,P0523,I thought I was alone in facing loneliness,Relatable,Relatable-2,simulated,Neutral
+C05054,P0387,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C05055,P0393,Please add subtitles to this procrastination post,Neutral,Neutral-10,simulated,Relatable
+C05057,P0046,Thanks for posting about career uncertainty,Neutral,Neutral-2,simulated,Neutral
+C05060,P0567,Thanks for posting about friendship,Neutral,Neutral-2,simulated,Neutral
+C05063,P0612,Finally someone understands my experience of college life,Relatable,Relatable-7,simulated,Relatable
+C05067,P0523,I deal with loneliness every week,Relatable,Relatable-10,simulated,Relatable
+C05072,P0027,I thought I was alone in facing academic pressure,Relatable,Relatable-2,simulated,Neutral
+C05076,P0265,Please add subtitles to this career uncertainty post,Neutral,Neutral-10,simulated,Relatable
+C05078,P0108,I deal with social anxiety every week,Relatable,Relatable-10,simulated,Relatable
+C05089,P0154,Thanks for posting about relationships,Neutral,Neutral-2,simulated,Neutral
+C05091,P0428,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C05092,P0109,I deal with career uncertainty every week,Relatable,Relatable-10,simulated,Relatable
+C05107,P0151,Can you share the source for social anxiety,Neutral,Neutral-7,simulated,Neutral

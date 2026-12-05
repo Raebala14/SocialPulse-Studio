@@ -1,0 +1,146 @@
+{
+  "source": "simulated",
+  "posts": 640,
+  "comments": 5120,
+  "views": 7453306,
+  "followers": 27663,
+  "relatable_pct": 50.8,
+  "viral_mae": 3.8738400359032523,
+  "viral_baseline_mae": 4.963817543605627,
+  "viral_r2": 0.3938046019908452,
+  "nlp": {
+    "Neutral": {
+      "precision": 0.6466165413533834,
+      "recall": 0.6913183279742765,
+      "f1-score": 0.6682206682206682,
+      "support": 622.0
+    },
+    "Relatable": {
+      "precision": 0.6981132075471698,
+      "recall": 0.6539027982326951,
+      "f1-score": 0.6752851711026616,
+      "support": 679.0
+    },
+    "accuracy": 0.6717909300538047,
+    "macro avg": {
+      "precision": 0.6723648744502766,
+      "recall": 0.6726105631034858,
+      "f1-score": 0.671752919661665,
+      "support": 1301.0
+    },
+    "weighted avg": {
+      "precision": 0.6734929720571351,
+      "recall": 0.6717909300538047,
+      "f1-score": 0.6719076762582343,
+      "support": 1301.0
+    }
+  },
+  "ab_short": 10.830366666666666,
+  "ab_long": 9.027533333333334,
+  "ab_p": 4.784288105746395e-08,
+  "ab_t": 5.640823323265246,
+  "forecast_mae": 2.363223248984985,
+  "top_topic": "Academic pressure",
+  "recommendations": [
+    {
+      "topic": "Academic pressure",
+      "duration_sec": 15,
+      "hook": "Visual",
+      "caption_style": "Statement",
+      "posting_slot": "Morning",
+      "observations": 7,
+      "historical_viral_score": 30.836502520918287,
+      "predicted_viral_score": 31.86784204259432
+    },
+    {
+      "topic": "Academic pressure",
+      "duration_sec": 15,
+      "hook": "Visual",
+      "caption_style": "Question",
+      "posting_slot": "Morning",
+      "observations": 5,
+      "historical_viral_score": 29.213662770779926,
+      "predicted_viral_score": 31.825762846470756
+    },
+    {
+      "topic": "Loneliness",
+      "duration_sec": 30,
+      "hook": "Visual",
+      "caption_style": "Question",
+      "posting_slot": "Evening",
+      "observations": 11,
+      "historical_viral_score": 31.598641368146613,
+      "predicted_viral_score": 31.472435891012402
+    },
+    {
+      "topic": "Academic pressure",
+      "duration_sec": 30,
+      "hook": "Text",
+      "caption_style": "Question",
+      "posting_slot": "Morning",
+      "observations": 5,
+      "historical_viral_score": 30.453780094617976,
+      "predicted_viral_score": 29.600723253576824
+    },
+    {
+      "topic": "Academic pressure",
+      "duration_sec": 30,
+      "hook": "Text",
+      "caption_style": "Statement",
+      "posting_slot": "Morning",
+      "observations": 6,
+      "historical_viral_score": 28.289909501917005,
+      "predicted_viral_score": 28.959402501186176
+    },
+    {
+      "topic": "Social anxiety",
+      "duration_sec": 15,
+      "hook": "Visual",
+      "caption_style": "Statement",
+      "posting_slot": "Evening",
+      "observations": 6,
+      "historical_viral_score": 30.07839340137428,
+      "predicted_viral_score": 28.610587960448385
+    },
+    {
+      "topic": "Procrastination",
+      "duration_sec": 30,
+      "hook": "Text",
+      "caption_style": "Question",
+      "posting_slot": "Evening",
+      "observations": 5,
+      "historical_viral_score": 22.881100771970235,
+      "predicted_viral_score": 27.784711046986107
+    },
+    {
+      "topic": "Social anxiety",
+      "duration_sec": 30,
+      "hook": "Visual",
+      "caption_style": "Statement",
+      "posting_slot": "Morning",
+      "observations": 5,
+      "historical_viral_score": 24.798140524821424,
+      "predicted_viral_score": 27.45296848995716
+    },
+    {
+      "topic": "Loneliness",
+      "duration_sec": 15,
+      "hook": "Visual",
+      "caption_style": "Question",
+      "posting_slot": "Evening",
+      "observations": 7,
+      "historical_viral_score": 24.12725933068769,
+      "predicted_viral_score": 26.650679889745266
+    },
+    {
+      "topic": "Loneliness",
+      "duration_sec": 30,
+      "hook": "Visual",
+      "caption_style": "Question",
+      "posting_slot": "Morning",
+      "observations": 5,
+      "historical_viral_score": 28.785244699476596,
+      "predicted_viral_score": 26.562798598882715
+    }
+  ]
+}

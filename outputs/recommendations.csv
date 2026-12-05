@@ -1,0 +1,49 @@
+topic,duration_sec,hook,caption_style,posting_slot,observations,historical_viral_score,predicted_viral_score
+Academic pressure,15,Visual,Statement,Morning,7,30.836502520918287,31.86784204259432
+Academic pressure,15,Visual,Question,Morning,5,29.213662770779926,31.825762846470756
+Loneliness,30,Visual,Question,Evening,11,31.598641368146613,31.472435891012402
+Academic pressure,30,Text,Question,Morning,5,30.453780094617976,29.600723253576824
+Academic pressure,30,Text,Statement,Morning,6,28.289909501917005,28.959402501186176
+Social anxiety,15,Visual,Statement,Evening,6,30.07839340137428,28.610587960448385
+Procrastination,30,Text,Question,Evening,5,22.881100771970235,27.784711046986107
+Social anxiety,30,Visual,Statement,Morning,5,24.798140524821424,27.45296848995716
+Loneliness,15,Visual,Question,Evening,7,24.12725933068769,26.650679889745266
+Loneliness,30,Visual,Question,Morning,5,28.785244699476596,26.562798598882715
+Career uncertainty,15,Text,Question,Evening,5,26.330680773301264,26.425066835372334
+Social anxiety,15,Text,Question,Morning,5,25.55671246227337,25.134166586520546
+Loneliness,15,Text,Question,Morning,6,24.975767876034112,24.981489422691844
+Procrastination,30,Visual,Statement,Evening,5,24.279947344810132,24.92923041276872
+Procrastination,30,Text,Statement,Evening,5,24.779503462164268,24.345314125915635
+Loneliness,15,Visual,Statement,Morning,7,24.24569193146134,24.2713070846206
+Loneliness,30,Text,Statement,Morning,6,23.542838940744335,23.715694907992667
+College life,30,Visual,Question,Evening,8,22.731906137729098,22.774068901484622
+Academic pressure,60,Text,Statement,Morning,11,22.02277158090329,22.513923839280036
+Academic pressure,60,Visual,Question,Morning,5,22.771568451551712,22.46670999203682
+College life,15,Visual,Question,Morning,5,22.69953590617739,22.279971974935616
+Procrastination,30,Text,Question,Morning,8,22.188587037696042,22.19214454225797
+College life,30,Visual,Question,Morning,5,23.548893663003064,22.08949709077595
+College life,15,Visual,Statement,Morning,5,20.743465492067735,21.647029249336253
+Social anxiety,60,Visual,Question,Evening,6,22.015703729312804,21.458628636822997
+Relationships,30,Visual,Statement,Evening,5,22.813402215436138,21.41294736921027
+Procrastination,60,Text,Question,Evening,10,20.69251418438386,21.30982006225534
+Relationships,30,Text,Question,Evening,5,21.972413429575788,20.85260745241378
+Procrastination,60,Visual,Statement,Evening,5,20.157288849842207,20.533610559361158
+Career uncertainty,30,Text,Question,Morning,5,21.11941698832961,20.121028227930093
+Career uncertainty,30,Visual,Question,Morning,10,19.602874492296998,20.069943762335082
+College life,30,Text,Statement,Evening,5,18.92047382631946,20.067956041194748
+College life,30,Text,Question,Morning,6,21.45254746672983,19.900109547473054
+Relationships,15,Text,Statement,Evening,5,19.31844830644964,19.80669859688716
+Social anxiety,60,Text,Question,Evening,8,19.344266014501112,19.722296359346338
+Relationships,15,Visual,Question,Morning,5,18.905567617868947,19.45691763923538
+Relationships,15,Text,Question,Morning,8,19.194321148738997,18.817357228065674
+Social anxiety,60,Text,Statement,Morning,6,20.085736933392344,18.683359226202594
+Friendship,30,Visual,Statement,Evening,6,18.274045888112713,18.132899455373444
+Procrastination,60,Visual,Question,Morning,5,17.647537336135397,18.129605217957504
+Friendship,15,Text,Question,Morning,5,17.2321242554628,17.925786034993845
+Friendship,30,Text,Question,Morning,7,16.8775561202707,17.499460280857114
+Career uncertainty,60,Visual,Question,Morning,5,18.42735284838173,16.95502311148376
+Friendship,15,Text,Statement,Morning,5,16.160585259559028,16.873570577323363
+Career uncertainty,60,Visual,Statement,Morning,6,15.014244517323915,16.00556770667832
+Career uncertainty,60,Text,Question,Morning,10,15.033590765972875,14.543205896170525
+College life,60,Visual,Statement,Morning,7,15.017570741785605,14.256543787719622
+Friendship,60,Visual,Statement,Morning,5,14.618815107819552,14.22924053735361

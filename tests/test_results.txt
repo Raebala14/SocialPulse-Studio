@@ -1,0 +1,10 @@
+PASS: analytics assertions
+PASS: Overview default route; 4 serialized charts
+PASS: Content Explorer default route; 3 serialized charts
+PASS: Virality Lab default route; 2 serialized charts
+PASS: Audience NLP default route; 2 serialized charts
+PASS: A/B Experiment default route; 2 serialized charts
+PASS: Trend Radar default route; 2 serialized charts
+PASS: Strategy Studio default route; 1 serialized charts
+PASS: Data & Validation default route; 0 serialized charts
+UI stub is not a live Streamlit/browser test.
